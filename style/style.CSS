@@ -2964,3 +2964,21 @@ html[dir="rtl"] .services-hero-eyebrow {
         transform: translateY(-4px) !important;
     }
 }
+
+
+/* Home welcome line */
+#home .home-welcome {
+    font-family: Poppins, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: #f3c653;
+    margin: 0 0 0.35rem;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+}
+
+@media (max-width: 768px) {
+    #home .home-welcome {
+        font-size: 1.05rem;
+    }
+}
