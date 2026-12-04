@@ -673,6 +673,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'nav-contact': 'Contact',
             'lang-toggle-text': 'AR',
             'home-prefix': '',
+            'home-welcome': "Welcome, I'm",
             'typing-words': [
                 'Full-Stack Developer | Frontend | Backend | UI/UX',
                 'React · Node.js · PHP (Laravel) · .NET (C#)',
@@ -988,6 +989,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'nav-contact': 'تواصل',
             'lang-toggle-text': 'EN',
             'home-prefix': '',
+            'home-welcome': 'أهلاً بك، أنا',
             'typing-words': [
                 'مطور Full-Stack | واجهات أمامية | خلفية | UI/UX',
                 'React · Node.js · PHP (Laravel) · .NET (C#)',
