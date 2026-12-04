@@ -6,7 +6,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- DOM ELEMENT SELECTORS ---
     const htmlElement = document.documentElement;
-    const loader = getElem('#loader');
     const langToggle = getElem('#lang-toggle');
     const navButtons = getAllElems('.nav-btn');
     const sections = getAllElems('main section');
@@ -29,7 +28,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // Protected Certificate Viewer selectors (view-only, original resolution, no zoom/download/PDF)
     const viewerModal = getElem('#viewer-modal');
     const closeModalBtn = getElem('#modal-closer');
-    const certViewerLoader = getElem('#cert-viewer-loader');
     const certViewerImage = getElem('#cert-viewer-image');
 
     // Image Gallery selectors (for design items if present)
@@ -168,7 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: 'date-depi',
             logo: 'LOGO/DEPI.png',
             thumbnail: 'Certificates/thumbs/DEPI.jpg',
-            image: 'Certificates/images/DEPI.png'
+            image: 'Certificates/images/DEPI.jpg'
         },
         {
             id: 'cert-harvard',
@@ -179,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: 'date-harvard',
             logo: 'LOGO/HARVARD.png',
             thumbnail: 'Certificates/thumbs/HARVARD.jpg',
-            image: 'Certificates/images/HARVARD.png'
+            image: 'Certificates/images/HARVARD.jpg'
         },
         {
             id: 'cert-aits',
@@ -190,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: '/assets/aistudio/image_cc11f630.png',
             thumbnail: 'Certificates/thumbs/AITS.jpg',
-            image: '/assets/aistudio/0_016be6dd.png'
+            image: '/assets/aistudio/0_016be6dd.jpg'
         },
         {
             id: 'cert-cambridge',
@@ -212,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: '/assets/aistudio/image_13e7b422.png',
             thumbnail: 'Certificates/thumbs/VODAFONE.jpg',
-            image: '/assets/aistudio/___________________________f462b552.png'
+            image: '/assets/aistudio/___________________________f462b552.jpg'
         },
         {
             id: 'cert-auc',
@@ -223,7 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/AUC.png',
             thumbnail: 'Certificates/thumbs/AUC.jpg',
-            image: 'Certificates/images/AUC.png'
+            image: 'Certificates/images/AUC.jpg'
         },
         {
             id: 'cert-meu',
@@ -234,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: 'date-meu',
             logo: 'LOGO/MEU.png',
             thumbnail: 'Certificates/thumbs/MEU.jpg',
-            image: '/assets/aistudio/__________a55d7061.png'
+            image: '/assets/aistudio/__________a55d7061.jpg'
         },
 
         // Existing Certificates (Preserved)
@@ -247,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/COURSERA.png',
             thumbnail: 'Certificates/thumbs/COURSERA.jpg',
-            image: 'Certificates/images/COURSERA.png'
+            image: 'Certificates/images/COURSERA.jpg'
         },
         {
             id: 'cert1',
@@ -258,7 +256,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/GOOGLE.png',
             thumbnail: 'Certificates/thumbs/GOOGLE1.jpg',
-            image: 'Certificates/images/GOOGLE1.png'
+            image: 'Certificates/images/GOOGLE1.jpg'
         },
         {
             id: 'cert2',
@@ -269,7 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: 'date-2024',
             logo: 'LOGO/GOOGLE.png',
             thumbnail: 'Certificates/thumbs/GOOGLE2.jpg',
-            image: 'Certificates/images/GOOGLE2.png'
+            image: 'Certificates/images/GOOGLE2.jpg'
         },
         {
             id: 'cert3',
@@ -280,7 +278,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: 'date-2024',
             logo: 'LOGO/GOOGLE.png',
             thumbnail: 'Certificates/thumbs/GOOGLE3.jpg',
-            image: 'Certificates/images/GOOGLE3.png'
+            image: 'Certificates/images/GOOGLE3.jpg'
         },
         {
             id: 'cert4',
@@ -291,7 +289,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/GOOGLE.png',
             thumbnail: 'Certificates/thumbs/GOOGLE4.jpg',
-            image: 'Certificates/images/GOOGLE4.png'
+            image: 'Certificates/images/GOOGLE4.jpg'
         },
         {
             id: 'cert17',
@@ -302,7 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/GDG.png',
             thumbnail: 'Certificates/thumbs/GDG.jpg',
-            image: 'Certificates/images/GDG.png'
+            image: 'Certificates/images/GDG.jpg'
         },
         {
             id: 'cert5',
@@ -313,7 +311,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/MICROSOFT.png',
             thumbnail: 'Certificates/thumbs/MICROSOFT1.jpg',
-            image: 'Certificates/images/MICROSOFT1.png'
+            image: 'Certificates/images/MICROSOFT1.jpg'
         },
         {
             id: 'cert6',
@@ -324,7 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/MICROSOFT.png',
             thumbnail: 'Certificates/thumbs/MICROSOFT2.jpg',
-            image: 'Certificates/images/MICROSOFT2.png'
+            image: 'Certificates/images/MICROSOFT2.jpg'
         },
         {
             id: 'cert7',
@@ -335,7 +333,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/MICROSOFT.png',
             thumbnail: 'Certificates/thumbs/MICROSOFT3.jpg',
-            image: 'Certificates/images/MICROSOFT3.png'
+            image: 'Certificates/images/MICROSOFT3.jpg'
         },
         {
             id: 'cert8',
@@ -346,7 +344,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/CISCO.png',
             thumbnail: 'Certificates/thumbs/CISCO1.jpg',
-            image: 'Certificates/images/CISCO1.png'
+            image: 'Certificates/images/CISCO1.jpg'
         },
         {
             id: 'cert9',
@@ -357,7 +355,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/CISCO.png',
             thumbnail: 'Certificates/thumbs/CISCO2.jpg',
-            image: 'Certificates/images/CISCO2.png'
+            image: 'Certificates/images/CISCO2.jpg'
         },
         {
             id: 'cert10',
@@ -368,7 +366,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/UDEMY.png',
             thumbnail: 'Certificates/thumbs/UDEMY1.jpg',
-            image: 'Certificates/images/UDEMY1.png'
+            image: 'Certificates/images/UDEMY1.jpg'
         },
         {
             id: 'cert11',
@@ -379,7 +377,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/UDEMY.png',
             thumbnail: 'Certificates/thumbs/UDEMY2.jpg',
-            image: 'Certificates/images/UDEMY2.png'
+            image: 'Certificates/images/UDEMY2.jpg'
         },
         {
             id: 'cert12',
@@ -390,7 +388,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/UDEMY.png',
             thumbnail: 'Certificates/thumbs/UDEMY3.jpg',
-            image: 'Certificates/images/UDEMY3.png'
+            image: 'Certificates/images/UDEMY3.jpg'
         },
         {
             id: 'cert13',
@@ -401,7 +399,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/UDEMY.png',
             thumbnail: 'Certificates/thumbs/UDEMY4.jpg',
-            image: 'Certificates/images/UDEMY4.png'
+            image: 'Certificates/images/UDEMY4.jpg'
         },
         {
             id: 'cert14',
@@ -412,7 +410,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/ICDL.png',
             thumbnail: 'Certificates/thumbs/ICDL.jpg',
-            image: 'Certificates/images/ICDL.png'
+            image: 'Certificates/images/ICDL.jpg'
         },
         {
             id: 'cert15',
@@ -423,7 +421,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/MINDLUSTER.png',
             thumbnail: 'Certificates/thumbs/MINDLUSTER2.jpg',
-            image: 'Certificates/images/MINDLUSTER2.png'
+            image: 'Certificates/images/MINDLUSTER2.jpg'
         },
         {
             id: 'cert16',
@@ -434,111 +432,125 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: 'LOGO/MINDLUSTER.png',
             thumbnail: 'Certificates/thumbs/MINDLUSTER1.jpg',
-            image: 'Certificates/images/MINDLUSTER1.png'
+            image: 'Certificates/images/MINDLUSTER1.jpg'
         }
     ];
 
     // --- PORTFOLIO PROJECTS DATA (All existing 86 projects preserved intact) ---
     const portfolioData = [
         // Featured Projects
-        { category: 'websites', titleKey: 'p1-title', image: 'images/Websites/metmind.png', liveUrl: 'https://project-graduation.ai.studio/', repoUrl: 'https://github.com/hamouda-10/meetmind-atlas' },
-        { category: 'websites', titleKey: 'p2-title', image: 'images/Websites/ESTEKRAR-RE.png', liveUrl: 'https://hamouda-10.github.io/ESTEKRAR-RE/index.html', repoUrl: 'https://github.com/hamouda-10/ESTEKRAR-RE' },
-        { category: 'websites', titleKey: 'p3-title', image: 'images/Websites/ALSHIFAA CLINIC.png', liveUrl: 'https://medi-book.ai.studio', repoUrl: 'https://github.com/khaledyasser2005/Doctor-Website' },
-        { category: 'websites', titleKey: 'p4-title', image: 'images/Websites/ELMAWADDA.png', liveUrl: 'https://elmawadda.ai.studio/', repoUrl: 'https://elmawadda.ai.studio/' },
-        { category: 'websites', titleKey: 'p5-title', image: 'images/Websites/KETABY.png', liveUrl: 'https://ketaby.ai.studio/', repoUrl: 'https://github.com/hamouda-10/KETABY' },
-        { category: 'websites', titleKey: 'p6-title', image: 'images/Websites/WHITE HONEY.png', liveUrl: 'https://white-honey.ai.studio', repoUrl: 'https://github.com/hamouda-10/WHITE-HONEY' },
-        { category: 'websites', titleKey: 'p7-title', image: 'images/Websites/Gelato Lab.png', liveUrl: 'https://gelato-lab.ai.studio', repoUrl: 'https://github.com/hamouda-10/Gelato-Lab' },
-        { category: 'websites', titleKey: 'p8-title', image: 'images/Websites/fish-cont.png', liveUrl: 'https://fish-cont.ai.studio', repoUrl: 'https://github.com/hamouda-10/Fish-Cont' },
-        { category: 'websites', titleKey: 'p9-title', image: 'images/Websites/cordex-scroll.png', liveUrl: 'https://cordex-scroll.ai.studio', repoUrl: 'https://github.com/hamouda-10/Cordex-Scroll' },
-        { category: 'websites', titleKey: 'p85-title', image: 'images/Websites/haldenn.png', liveUrl: 'https://haldenn.ai.studio', repoUrl: 'https://github.com/hamouda-10/haldenn' },
-        { category: 'websites', titleKey: 'p86-title', image: 'images/Websites/fable-five.png', liveUrl: 'https://fable-five.ai.studio', repoUrl: 'https://github.com/hamouda-10/fable-five' },
-        { category: 'websites', titleKey: 'p10-title', image: 'images/Websites/bokhor.png', liveUrl: 'https://bokhor.ai.studio', repoUrl: 'https://github.com/hamouda-10/bokhor' },
-        { category: 'websites', titleKey: 'p11-title', image: 'images/Websites/Frostgate Russia.png', liveUrl: 'https://frostgate-russia.ai.studio', repoUrl: 'https://github.com/hamouda-10/Frostgate-Russia' },
-        { category: 'websites', titleKey: 'p12-title', image: 'images/Websites/noche-viva.png', liveUrl: 'https://noche-viva.ai.studio', repoUrl: 'https://github.com/hamouda-10/noche-viva' },
-        { category: 'websites', titleKey: 'p80-title', image: 'images/Websites/aeris-sky.png', liveUrl: 'https://aeris-sky.ai.studio', repoUrl: 'https://github.com/hamouda-10/aeris-sky' },
-        { category: 'websites', titleKey: 'p81-title', image: 'images/Websites/safaari.png', liveUrl: 'https://safaari.ai.studio', repoUrl: 'https://github.com/hamouda-10/safaari' },
-        { category: 'websites', titleKey: 'p82-title', image: 'images/Websites/seven-wonders.png', liveUrl: 'https://seven-wonders.ai.studio', repoUrl: 'https://github.com/hamouda-10/Seven-Wonders' },
-        { category: 'websites', titleKey: 'p84-title', image: 'images/Websites/berrywell.png', liveUrl: 'https://berrywell.ai.studio', repoUrl: 'https://github.com/hamouda-10/berrywell' },
-        { category: 'websites', titleKey: 'p13-title', image: 'images/Websites/Offcut.png', liveUrl: 'https://offcut-10.ai.studio', repoUrl: 'https://github.com/hamouda-10/Offcut' },
-        { category: 'websites', titleKey: 'p14-title', image: 'images/Websites/dresses.png', liveUrl: 'https://dresses.ai.studio', repoUrl: 'https://github.com/hamouda-10/dresses' },
-        { category: 'websites', titleKey: 'p15-title', image: 'images/Websites/nazaar.png', liveUrl: 'https://nazaar.ai.studio', repoUrl: 'https://github.com/hamouda-10/nazaar' },
-        { category: 'websites', titleKey: 'p16-title', image: 'images/Websites/broova.png', liveUrl: 'https://broova.ai.studio', repoUrl: 'https://github.com/hamouda-10/broova' },
-        { category: 'websites', titleKey: 'p79-title', image: 'images/Websites/hala-lab.png', liveUrl: 'https://hala-lab.ai.studio', repoUrl: 'https://github.com/hamouda-10/hala-lab' },
-        { category: 'websites', titleKey: 'p83-title', image: 'images/Websites/litho-build.png', liveUrl: 'https://litho-build.ai.studio', repoUrl: 'https://github.com/hamouda-10/litho-build' },
-        { category: 'websites', titleKey: 'p17-title', image: 'images/Websites/BLENDY.png', liveUrl: 'https://blendy.ai.studio', repoUrl: 'https://github.com/hamouda-10/BLENDY' },
-        { category: 'websites', titleKey: 'p18-title', image: 'images/Websites/harborlux.png', liveUrl: 'https://harborlux.ai.studio', repoUrl: 'https://github.com/hamouda-10/harborlux' },
-        { category: 'websites', titleKey: 'p19-title', image: 'images/Websites/Krung Travel.png', liveUrl: 'https://krung-travel.ai.studio', repoUrl: 'https://github.com/hamouda-10/krung-travel' },
-        { category: 'websites', titleKey: 'p20-title', image: 'images/Websites/ride-out.png', liveUrl: 'https://ride-out.ai.studio', repoUrl: 'https://github.com/hamouda-10/ride-out' },
-        { category: 'websites', titleKey: 'p21-title', image: 'images/Websites/sun-roof.png', liveUrl: 'https://sun-roof.ai.studio', repoUrl: 'https://github.com/hamouda-10/sun-roof' },
-        { category: 'websites', titleKey: 'p22-title', image: 'images/Websites/Saltwake.png', liveUrl: 'https://saltwake.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
-        { category: 'websites', titleKey: 'p23-title', image: 'images/Websites/AIRPLANE.png', liveUrl: 'https://AIRPLANE.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
-        { category: 'websites', titleKey: 'p24-title', image: 'images/Websites/POKE PAL.png', liveUrl: 'https://poke-pal.ai.studio/', repoUrl: 'https://github.com/hamouda-10/POKE-PAL' },
-        { category: 'websites', titleKey: 'p25-title', image: 'images/Websites/the-weather.png', liveUrl: 'https://the-weather.ai.studio', repoUrl: 'https://github.com/hamouda-10/the-weather' },
-        { category: 'websites', titleKey: 'p26-title', image: 'images/Websites/hiven-honey.png', liveUrl: 'https://hiven-honey.ai.studio', repoUrl: 'https://github.com/hamouda-10/hiven-honey' },
-        { category: 'websites', titleKey: 'p27-title', image: 'images/Websites/CAMERA PRO.png', liveUrl: 'https://camera-proo.ai.studio', repoUrl: 'https://github.com/hamouda-10/CAMERA-PRO' },
-        { category: 'websites', titleKey: 'p28-title', image: 'images/Websites/ANIMALS ZOO.png', liveUrl: 'https://animals-zoo.ai.studio', repoUrl: 'https://github.com/hamouda-10/ANIMALS-ZOO' },
-        { category: 'websites', titleKey: 'p29-title', image: 'images/Websites/MONS.png', liveUrl: 'https://hamouda-10.github.io/MONS/', repoUrl: 'https://github.com/hamouda-10/MONS' },
-        { category: 'websites', titleKey: 'p30-title', image: 'images/Websites/KYNE-AERO.png', liveUrl: 'https://hamouda-10.github.io/KYNE-AERO/', repoUrl: 'https://github.com/hamouda-10/KYNE-AERO' },
-        { category: 'websites', titleKey: 'p31-title', image: 'images/Websites/VANTE.png', liveUrl: 'https://airplane-0.ai.studio', repoUrl: 'https://github.com/hamouda-10/AIRPLANE' },
-        { category: 'websites', titleKey: 'p32-title', image: 'images/Websites/Kolibrie.png', liveUrl: 'https://kolibrie.ai.studio', repoUrl: 'https://github.com/hamouda-10/Kolibrie-' },
-        { category: 'websites', titleKey: 'p33-title', image: 'images/Websites/VEYRA.png', liveUrl: 'https://veyraaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/VEYRA' },
-        { category: 'websites', titleKey: 'p34-title', image: 'images/Websites/Aegis Augment.png', liveUrl: 'https://aegis-augment.ai.studio', repoUrl: 'https://github.com/hamouda-10/Aegis-Augment-' },
-        { category: 'websites', titleKey: 'p35-title', image: 'images/Websites/STRIDE 3D.png', liveUrl: 'https://stride-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/STRIDE-3D' },
-        { category: 'websites', titleKey: 'p36-title', image: 'images/Websites/JAC 3D.png', liveUrl: 'https://jack-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/JAC-3D' },
-        { category: 'websites', titleKey: 'p37-title', image: 'images/Websites/THE SEA.png', liveUrl: 'https://el-mokna.ai.studio/', repoUrl: 'https://github.com/hamouda-10/THE-SEA' },
-        { category: 'websites', titleKey: 'p38-title', image: 'images/Websites/CAMERA.png', liveUrl: 'https://hamouda-10.github.io/camera/', repoUrl: 'https://github.com/hamouda-10/camera' },
-        { category: 'websites', titleKey: 'p39-title', image: 'images/Websites/PEXELZO.png', liveUrl: 'https://pixelzo.ai.studio/', repoUrl: 'https://github.com/hamouda-10/PEXELZO' },
-        { category: 'websites', titleKey: 'p40-title', image: 'images/Websites/CV.png', liveUrl: 'https://hamouda-10.github.io/CV-CHECKER/', repoUrl: 'https://github.com/hamouda-10/CV-CHECKER' },
-        { category: 'websites', titleKey: 'p41-title', image: 'images/Websites/GYMFLOW.png', liveUrl: 'https://asset-manager--sallahhoda662.replit.app/', repoUrl: 'https://github.com/hamouda-10/GymFlow-Pro' },
-        { category: 'websites', titleKey: 'p42-title', image: 'images/Websites/VIRAL CONTENT.png', liveUrl: 'https://hamouda-10.github.io/Estate-Lens/', repoUrl: 'https://github.com/hamouda-10/Estate-Lens' },
-        { category: 'websites', titleKey: 'p43-title', image: 'images/Websites/Fruit.png', liveUrl: 'https://hamouda-10.github.io/TRANING-PROJECT/', repoUrl: 'https://github.com/hamouda-10/TRANING-PROJECT' },
-        { category: 'websites', titleKey: 'p44-title', image: 'images/Websites/MADINATY.png', liveUrl: 'https://hamouda-10.github.io/1/', repoUrl: 'https://github.com/hamouda-10/1' },
-        { category: 'websites', titleKey: 'p45-title', image: 'images/Websites/PORTFOLIO.png', liveUrl: 'https://hamouda-10.github.io/ORANGE-PORTFOLIO/', repoUrl: 'https://github.com/hamouda-10/ORANGE-PORTFOLIO-' },
+        { category: 'websites', titleKey: 'p1-title', image: 'images/Websites/metmind.jpg', liveUrl: 'https://project-graduation.ai.studio/', repoUrl: 'https://github.com/hamouda-10/meetmind-atlas' },
+        { category: 'websites', titleKey: 'p2-title', image: 'images/Websites/ESTEKRAR-RE.jpg', liveUrl: 'https://hamouda-10.github.io/ESTEKRAR-RE/index.html', repoUrl: 'https://github.com/hamouda-10/ESTEKRAR-RE' },
+        { category: 'websites', titleKey: 'p3-title', image: 'images/Websites/ALSHIFAA CLINIC.jpg', liveUrl: 'https://medi-book.ai.studio', repoUrl: 'https://github.com/khaledyasser2005/Doctor-Website' },
+        { category: 'websites', titleKey: 'p4-title', image: 'images/Websites/ELMAWADDA.jpg', liveUrl: 'https://elmawadda.ai.studio/', repoUrl: 'https://elmawadda.ai.studio/' },
+        { category: 'websites', titleKey: 'p5-title', image: 'images/Websites/KETABY.jpg', liveUrl: 'https://ketaby.ai.studio/', repoUrl: 'https://github.com/hamouda-10/KETABY' },
+        { category: 'websites', titleKey: 'p6-title', image: 'images/Websites/WHITE HONEY.jpg', liveUrl: 'https://white-honey.ai.studio', repoUrl: 'https://github.com/hamouda-10/WHITE-HONEY' },
+        { category: 'websites', titleKey: 'p7-title', image: 'images/Websites/Gelato Lab.jpg', liveUrl: 'https://gelato-lab.ai.studio', repoUrl: 'https://github.com/hamouda-10/Gelato-Lab' },
+        { category: 'websites', titleKey: 'p8-title', image: 'images/Websites/fish-cont.jpg', liveUrl: 'https://fish-cont.ai.studio', repoUrl: 'https://github.com/hamouda-10/Fish-Cont' },
+        { category: 'websites', titleKey: 'p96-title', image: '/assets/aistudio/image_ed9f0d40.png', liveUrl: 'https://kalapa.ai.studio', repoUrl: 'https://github.com/hamouda-10/kalapa' },
+        { category: 'websites', titleKey: 'p9-title', image: 'images/Websites/cordex-scroll.jpg', liveUrl: 'https://cordex-scroll.ai.studio', repoUrl: 'https://github.com/hamouda-10/Cordex-Scroll' },
+        { category: 'websites', titleKey: 'p85-title', image: 'images/Websites/haldenn.jpg', liveUrl: 'https://haldenn.ai.studio', repoUrl: 'https://github.com/hamouda-10/haldenn' },
+        { category: 'websites', titleKey: 'p86-title', image: 'images/Websites/fable-five.jpg', liveUrl: 'https://fable-five.ai.studio', repoUrl: 'https://github.com/hamouda-10/fable-five' },
+        { category: 'websites', titleKey: 'p90-title', image: '/assets/aistudio/image_38d17970.png', liveUrl: 'https://glassess.ai.studio', repoUrl: 'https://github.com/hamouda-10/glassess' },
+        { category: 'websites', titleKey: 'p91-title', image: '/assets/aistudio/image_8def3df0.png', liveUrl: 'https://bun-cake.ai.studio', repoUrl: 'https://github.com/hamouda-10/bun-cake' },
+        { category: 'websites', titleKey: 'p89-title', image: '/assets/aistudio/image_fc6678df.png', liveUrl: 'https://library-cd.ai.studio', repoUrl: 'https://github.com/hamouda-10/library-cd' },
+        { category: 'websites', titleKey: 'p87-title', image: '/assets/aistudio/image_6beacf90.png', liveUrl: 'https://hot-solar.ai.studio', repoUrl: 'https://github.com/hamouda-10/hot-solar' },
+        { category: 'websites', titleKey: 'p95-title', image: '/assets/aistudio/image_76f814a0.png', liveUrl: 'https://sapheira.ai.studio', repoUrl: 'https://github.com/hamouda-10/sapheira' },
+        { category: 'websites', titleKey: 'p88-title', image: '/assets/aistudio/image_c3793432.png', liveUrl: 'https://pearl-teaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/pearl-teaa' },
+        { category: 'websites', titleKey: 'p10-title', image: 'images/Websites/bokhor.jpg', liveUrl: 'https://bokhor.ai.studio', repoUrl: 'https://github.com/hamouda-10/bokhor' },
+        { category: 'websites', titleKey: 'p93-title', image: '/assets/aistudio/image_016ab65b.png', liveUrl: 'https://abdelrahman-gaming-store.ai.studio', repoUrl: 'https://github.com/hamouda-10/ABDELRAHMAN-GAMING-STORE' },
+        { category: 'websites', titleKey: 'p11-title', image: 'images/Websites/Frostgate Russia.jpg', liveUrl: 'https://frostgate-russia.ai.studio', repoUrl: 'https://github.com/hamouda-10/Frostgate-Russia' },
+        { category: 'websites', titleKey: 'p12-title', image: 'images/Websites/noche-viva.jpg', liveUrl: 'https://noche-viva.ai.studio', repoUrl: 'https://github.com/hamouda-10/noche-viva' },
+        { category: 'websites', titleKey: 'p80-title', image: 'images/Websites/aeris-sky.jpg', liveUrl: 'https://aeris-sky.ai.studio', repoUrl: 'https://github.com/hamouda-10/aeris-sky' },
+        { category: 'websites', titleKey: 'p81-title', image: 'images/Websites/safaari.jpg', liveUrl: 'https://safaari.ai.studio', repoUrl: 'https://github.com/hamouda-10/safaari' },
+        { category: 'websites', titleKey: 'p82-title', image: 'images/Websites/seven-wonders.jpg', liveUrl: 'https://seven-wonders.ai.studio', repoUrl: 'https://github.com/hamouda-10/Seven-Wonders' },
+        { category: 'websites', titleKey: 'p84-title', image: 'images/Websites/berrywell.jpg', liveUrl: 'https://berrywell.ai.studio', repoUrl: 'https://github.com/hamouda-10/berrywell' },
+        { category: 'websites', titleKey: 'p13-title', image: 'images/Websites/Offcut.jpg', liveUrl: 'https://offcut-10.ai.studio', repoUrl: 'https://github.com/hamouda-10/Offcut' },
+        { category: 'websites', titleKey: 'p14-title', image: 'images/Websites/dresses.jpg', liveUrl: 'https://dresses.ai.studio', repoUrl: 'https://github.com/hamouda-10/dresses' },
+        { category: 'websites', titleKey: 'p15-title', image: 'images/Websites/nazaar.jpg', liveUrl: 'https://nazaar.ai.studio', repoUrl: 'https://github.com/hamouda-10/nazaar' },
+        { category: 'websites', titleKey: 'p16-title', image: 'images/Websites/broova.jpg', liveUrl: 'https://broova.ai.studio', repoUrl: 'https://github.com/hamouda-10/broova' },
+        { category: 'websites', titleKey: 'p79-title', image: 'images/Websites/hala-lab.jpg', liveUrl: 'https://hala-lab.ai.studio', repoUrl: 'https://github.com/hamouda-10/hala-lab' },
+        { category: 'websites', titleKey: 'p83-title', image: 'images/Websites/litho-build.jpg', liveUrl: 'https://litho-build.ai.studio', repoUrl: 'https://github.com/hamouda-10/litho-build' },
+        { category: 'websites', titleKey: 'p99-title', image: '/assets/aistudio/image_499e1f18.png', liveUrl: 'https://virtualfitt.ai.studio', repoUrl: 'https://github.com/hamouda-10/virtualfitt' },
+        { category: 'websites', titleKey: 'p17-title', image: 'images/Websites/BLENDY.jpg', liveUrl: 'https://blendy.ai.studio', repoUrl: 'https://github.com/hamouda-10/BLENDY' },
+        { category: 'websites', titleKey: 'p92-title', image: '/assets/aistudio/image_fee9f152.png', liveUrl: 'https://solvane-science.ai.studio', repoUrl: 'https://github.com/hamouda-10/solvane-science' },
+        { category: 'websites', titleKey: 'p94-title', image: '/assets/aistudio/image_7873e81f.png', liveUrl: 'https://cups-juice.ai.studio', repoUrl: 'https://github.com/hamouda-10/cups-juice' },
+        { category: 'websites', titleKey: 'p18-title', image: 'images/Websites/harborlux.jpg', liveUrl: 'https://harborlux.ai.studio', repoUrl: 'https://github.com/hamouda-10/harborlux' },
+        { category: 'websites', titleKey: 'p19-title', image: 'images/Websites/Krung Travel.jpg', liveUrl: 'https://krung-travel.ai.studio', repoUrl: 'https://github.com/hamouda-10/krung-travel' },
+        { category: 'websites', titleKey: 'p20-title', image: 'images/Websites/ride-out.jpg', liveUrl: 'https://ride-out.ai.studio', repoUrl: 'https://github.com/hamouda-10/ride-out' },
+        { category: 'websites', titleKey: 'p97-title', image: '/assets/aistudio/image_1632c28e.png', liveUrl: 'https://fyelom.ai.studio/', repoUrl: 'https://github.com/hamouda-10/fyelom' },
+        { category: 'websites', titleKey: 'p21-title', image: 'images/Websites/sun-roof.jpg', liveUrl: 'https://sun-roof.ai.studio', repoUrl: 'https://github.com/hamouda-10/sun-roof' },
+        { category: 'websites', titleKey: 'p22-title', image: 'images/Websites/Saltwake.jpg', liveUrl: 'https://saltwake.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
+        { category: 'websites', titleKey: 'p23-title', image: 'images/Websites/AIRPLANE.jpg', liveUrl: 'https://AIRPLANE.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
+        { category: 'websites', titleKey: 'p24-title', image: 'images/Websites/POKE PAL.jpg', liveUrl: 'https://poke-pal.ai.studio/', repoUrl: 'https://github.com/hamouda-10/POKE-PAL' },
+        { category: 'websites', titleKey: 'p25-title', image: 'images/Websites/the-weather.jpg', liveUrl: 'https://the-weather.ai.studio', repoUrl: 'https://github.com/hamouda-10/the-weather' },
+        { category: 'websites', titleKey: 'p26-title', image: 'images/Websites/hiven-honey.jpg', liveUrl: 'https://hiven-honey.ai.studio', repoUrl: 'https://github.com/hamouda-10/hiven-honey' },
+        { category: 'websites', titleKey: 'p27-title', image: 'images/Websites/CAMERA PRO.jpg', liveUrl: 'https://camera-proo.ai.studio', repoUrl: 'https://github.com/hamouda-10/CAMERA-PRO' },
+        { category: 'websites', titleKey: 'p100-title', image: '/assets/aistudio/image_d2dd8162.png', liveUrl: 'https://gamr-fatil.ai.studio', repoUrl: 'https://github.com/hamouda-10/gamr-fatil' },
+        { category: 'websites', titleKey: 'p28-title', image: 'images/Websites/ANIMALS ZOO.jpg', liveUrl: 'https://animals-zoo.ai.studio', repoUrl: 'https://github.com/hamouda-10/ANIMALS-ZOO' },
+        { category: 'websites', titleKey: 'p29-title', image: 'images/Websites/MONS.jpg', liveUrl: 'https://hamouda-10.github.io/MONS/', repoUrl: 'https://github.com/hamouda-10/MONS' },
+        { category: 'websites', titleKey: 'p30-title', image: 'images/Websites/KYNE-AERO.jpg', liveUrl: 'https://hamouda-10.github.io/KYNE-AERO/', repoUrl: 'https://github.com/hamouda-10/KYNE-AERO' },
+        { category: 'websites', titleKey: 'p98-title', image: '/assets/aistudio/image_51540ca3.png', liveUrl: 'https://phosphor-compiling.ai.studio', repoUrl: 'https://github.com/hamouda-10/phosphor-compiling' },
+        { category: 'websites', titleKey: 'p31-title', image: 'images/Websites/VANTE.jpg', liveUrl: 'https://airplane-0.ai.studio', repoUrl: 'https://github.com/hamouda-10/AIRPLANE' },
+        { category: 'websites', titleKey: 'p32-title', image: 'images/Websites/Kolibrie.jpg', liveUrl: 'https://kolibrie.ai.studio', repoUrl: 'https://github.com/hamouda-10/Kolibrie-' },
+        { category: 'websites', titleKey: 'p33-title', image: 'images/Websites/VEYRA.jpg', liveUrl: 'https://veyraaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/VEYRA' },
+        { category: 'websites', titleKey: 'p34-title', image: 'images/Websites/Aegis Augment.jpg', liveUrl: 'https://aegis-augment.ai.studio', repoUrl: 'https://github.com/hamouda-10/Aegis-Augment-' },
+        { category: 'websites', titleKey: 'p35-title', image: 'images/Websites/STRIDE 3D.jpg', liveUrl: 'https://stride-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/STRIDE-3D' },
+        { category: 'websites', titleKey: 'p36-title', image: 'images/Websites/JAC 3D.jpg', liveUrl: 'https://jack-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/JAC-3D' },
+        { category: 'websites', titleKey: 'p37-title', image: 'images/Websites/THE SEA.jpg', liveUrl: 'https://el-mokna.ai.studio/', repoUrl: 'https://github.com/hamouda-10/THE-SEA' },
+        { category: 'websites', titleKey: 'p38-title', image: 'images/Websites/CAMERA.jpg', liveUrl: 'https://hamouda-10.github.io/camera/', repoUrl: 'https://github.com/hamouda-10/camera' },
+        { category: 'websites', titleKey: 'p39-title', image: 'images/Websites/PEXELZO.jpg', liveUrl: 'https://pixelzo.ai.studio/', repoUrl: 'https://github.com/hamouda-10/PEXELZO' },
+        { category: 'websites', titleKey: 'p40-title', image: 'images/Websites/CV.jpg', liveUrl: 'https://hamouda-10.github.io/CV-CHECKER/', repoUrl: 'https://github.com/hamouda-10/CV-CHECKER' },
+        { category: 'websites', titleKey: 'p41-title', image: 'images/Websites/GYMFLOW.jpg', liveUrl: 'https://asset-manager--sallahhoda662.replit.app/', repoUrl: 'https://github.com/hamouda-10/GymFlow-Pro' },
+        { category: 'websites', titleKey: 'p42-title', image: 'images/Websites/VIRAL CONTENT.jpg', liveUrl: 'https://hamouda-10.github.io/Estate-Lens/', repoUrl: 'https://github.com/hamouda-10/Estate-Lens' },
+        { category: 'websites', titleKey: 'p43-title', image: 'images/Websites/Fruit.jpg', liveUrl: 'https://hamouda-10.github.io/TRANING-PROJECT/', repoUrl: 'https://github.com/hamouda-10/TRANING-PROJECT' },
+        { category: 'websites', titleKey: 'p44-title', image: 'images/Websites/MADINATY.jpg', liveUrl: 'https://hamouda-10.github.io/1/', repoUrl: 'https://github.com/hamouda-10/1' },
+        { category: 'websites', titleKey: 'p45-title', image: 'images/Websites/PORTFOLIO.jpg', liveUrl: 'https://hamouda-10.github.io/ORANGE-PORTFOLIO/', repoUrl: 'https://github.com/hamouda-10/ORANGE-PORTFOLIO-' },
 
         // Professional Websites
-        { category: 'websites', titleKey: 'p46-title', image: 'images/Websites/PRO COURSES.png', liveUrl: 'https://hamouda-10.github.io/PRO-COURSES/', repoUrl: 'https://github.com/hamouda-10/PRO-COURSES' },
-        { category: 'websites', titleKey: 'p47-title', image: 'images/Websites/AMAZONE CLONE.png', liveUrl: 'https://hamouda-10.github.io/STORE-AMAZON-/', repoUrl: 'https://github.com/hamouda-10/STORE-AMAZON-' },
-        { category: 'websites', titleKey: 'p48-title', image: 'images/Websites/HEADPHONE.png', liveUrl: 'https://hamouda-10.github.io/HEADPHONES/', repoUrl: 'https://github.com/hamouda-10/HEADPHONES' },
-        { category: 'websites', titleKey: 'p49-title', image: 'images/Websites/EDUCATION PLATFORM.png', liveUrl: 'https://hamouda-10.github.io/edu-platform-elshoura/#', repoUrl: 'https://github.com/hamouda-10/edu-platform-elshoura' },
-        { category: 'websites', titleKey: 'p50-title', image: 'images/Websites/YOUTUBE CLONE.png', liveUrl: 'https://hamouda-10.github.io/YOUTUBE-CLONE/', repoUrl: 'https://github.com/hamouda-10/YOUTUBE-CLONE' },
+        { category: 'websites', titleKey: 'p46-title', image: 'images/Websites/PRO COURSES.jpg', liveUrl: 'https://hamouda-10.github.io/PRO-COURSES/', repoUrl: 'https://github.com/hamouda-10/PRO-COURSES' },
+        { category: 'websites', titleKey: 'p47-title', image: 'images/Websites/AMAZONE CLONE.jpg', liveUrl: 'https://hamouda-10.github.io/STORE-AMAZON-/', repoUrl: 'https://github.com/hamouda-10/STORE-AMAZON-' },
+        { category: 'websites', titleKey: 'p48-title', image: 'images/Websites/HEADPHONE.jpg', liveUrl: 'https://hamouda-10.github.io/HEADPHONES/', repoUrl: 'https://github.com/hamouda-10/HEADPHONES' },
+        { category: 'websites', titleKey: 'p49-title', image: 'images/Websites/EDUCATION PLATFORM.jpg', liveUrl: 'https://hamouda-10.github.io/edu-platform-elshoura/#', repoUrl: 'https://github.com/hamouda-10/edu-platform-elshoura' },
+        { category: 'websites', titleKey: 'p50-title', image: 'images/Websites/YOUTUBE CLONE.jpg', liveUrl: 'https://hamouda-10.github.io/YOUTUBE-CLONE/', repoUrl: 'https://github.com/hamouda-10/YOUTUBE-CLONE' },
 
         // Interactive Projects
-        { category: 'websites', titleKey: 'p51-title', image: 'images/Websites/COINSHIFT.png', liveUrl: 'https://hamouda-10.github.io/COINSHIFT/', repoUrl: 'https://github.com/hamouda-10/COINSHIFT' },
-        { category: 'websites', titleKey: 'p52-title', image: 'images/Websites/MANAGE COINS.png', liveUrl: 'https://hamouda-10.github.io/MANAGE-COINS/', repoUrl: 'https://github.com/hamouda-10/MANAGE-COINS' },
-        { category: 'websites', titleKey: 'p53-title', image: 'images/Websites/FITNESS.png', liveUrl: 'https://hamouda-10.github.io/FITNESS/', repoUrl: 'https://github.com/hamouda-10/FITNESS' },
-        { category: 'websites', titleKey: 'p54-title', image: 'images/Websites/MATENSASH.png', liveUrl: 'https://hamouda-10.github.io/MATENSASH//', repoUrl: 'https://github.com/hamouda-10/MATENSASH' },
-        { category: 'websites', titleKey: 'p55-title', image: 'images/Websites/EH ELMOSHKELAH.png', liveUrl: 'https://what-s-wrong.ai.studio/', repoUrl: 'https://github.com/hamouda-10/EH-ELMOSHKELAH' },
-        { category: 'websites', titleKey: 'p56-title', image: 'images/Websites/what-should-i-say.png', liveUrl: 'https://what-should-i-say.ai.studio/', repoUrl: 'https://github.com/hamouda-10/what-should-i-say' },
+        { category: 'websites', titleKey: 'p51-title', image: 'images/Websites/COINSHIFT.jpg', liveUrl: 'https://hamouda-10.github.io/COINSHIFT/', repoUrl: 'https://github.com/hamouda-10/COINSHIFT' },
+        { category: 'websites', titleKey: 'p52-title', image: 'images/Websites/MANAGE COINS.jpg', liveUrl: 'https://hamouda-10.github.io/MANAGE-COINS/', repoUrl: 'https://github.com/hamouda-10/MANAGE-COINS' },
+        { category: 'websites', titleKey: 'p53-title', image: 'images/Websites/FITNESS.jpg', liveUrl: 'https://hamouda-10.github.io/FITNESS/', repoUrl: 'https://github.com/hamouda-10/FITNESS' },
+        { category: 'websites', titleKey: 'p54-title', image: 'images/Websites/MATENSASH.jpg', liveUrl: 'https://hamouda-10.github.io/MATENSASH//', repoUrl: 'https://github.com/hamouda-10/MATENSASH' },
+        { category: 'websites', titleKey: 'p55-title', image: 'images/Websites/EH ELMOSHKELAH.jpg', liveUrl: 'https://what-s-wrong.ai.studio/', repoUrl: 'https://github.com/hamouda-10/EH-ELMOSHKELAH' },
+        { category: 'websites', titleKey: 'p56-title', image: 'images/Websites/what-should-i-say.jpg', liveUrl: 'https://what-should-i-say.ai.studio/', repoUrl: 'https://github.com/hamouda-10/what-should-i-say' },
 
         // New Projects
-        { category: 'websites', titleKey: 'p57-title', image: 'images/Websites/AMANAK.png', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/AMANAK' },
-        { category: 'websites', titleKey: 'p58-title', image: 'images/Websites/MY LIBRARY.png', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/My-Library' },
-        { category: 'websites', titleKey: 'p59-title', image: 'images/Websites/TIME PRAYER.png', liveUrl: 'https://hamouda-10.github.io/TIME-OF-PRAYER/', repoUrl: 'https://github.com/hamouda-10/TIME-OF-PRAYER' },
-        { category: 'websites', titleKey: 'p60-title', image: 'images/Websites/ANALYSIS.png', liveUrl: 'https://hamouda-10.github.io/ANALYSIS/', repoUrl: 'https://github.com/hamouda-10/ANALYSIS' },
-        { category: 'websites', titleKey: 'p61-title', image: 'images/Websites/GUESS FOOD.png', liveUrl: 'https://hamouda-10.github.io/GUESS-FOOD/', repoUrl: 'https://github.com/hamouda-10/GUESS-FOOD' },
-        { category: 'websites', titleKey: 'p62-title', image: 'images/Websites/TAGWEED.png', liveUrl: 'https://hamouda-10.github.io/TAGWEED/', repoUrl: 'https://github.com/hamouda-10/TAGWEED' },
-        { category: 'websites', titleKey: 'p63-title', image: 'images/Websites/IZAA.png', liveUrl: 'https://hamouda-10.github.io/IZAA/', repoUrl: 'https://github.com/hamouda-10/IZAA' },
-        { category: 'websites', titleKey: 'p64-title', image: 'images/Websites/WHITE BOARD.png', liveUrl: 'https://hamouda-10.github.io/White-Board/', repoUrl: 'https://github.com/hamouda-10/White-Board' },
-        { category: 'websites', titleKey: 'p65-title', image: 'images/Websites/XO GAME.png', liveUrl: 'https://hamouda-10.github.io/PRO-XO-GAME/', repoUrl: 'https://github.com/hamouda-10/PRO-XO-GAME' },
+        { category: 'websites', titleKey: 'p57-title', image: 'images/Websites/AMANAK.jpg', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/AMANAK' },
+        { category: 'websites', titleKey: 'p58-title', image: 'images/Websites/MY LIBRARY.jpg', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/My-Library' },
+        { category: 'websites', titleKey: 'p59-title', image: 'images/Websites/TIME PRAYER.jpg', liveUrl: 'https://hamouda-10.github.io/TIME-OF-PRAYER/', repoUrl: 'https://github.com/hamouda-10/TIME-OF-PRAYER' },
+        { category: 'websites', titleKey: 'p60-title', image: 'images/Websites/ANALYSIS.jpg', liveUrl: 'https://hamouda-10.github.io/ANALYSIS/', repoUrl: 'https://github.com/hamouda-10/ANALYSIS' },
+        { category: 'websites', titleKey: 'p61-title', image: 'images/Websites/GUESS FOOD.jpg', liveUrl: 'https://hamouda-10.github.io/GUESS-FOOD/', repoUrl: 'https://github.com/hamouda-10/GUESS-FOOD' },
+        { category: 'websites', titleKey: 'p62-title', image: 'images/Websites/TAGWEED.jpg', liveUrl: 'https://hamouda-10.github.io/TAGWEED/', repoUrl: 'https://github.com/hamouda-10/TAGWEED' },
+        { category: 'websites', titleKey: 'p63-title', image: 'images/Websites/IZAA.jpg', liveUrl: 'https://hamouda-10.github.io/IZAA/', repoUrl: 'https://github.com/hamouda-10/IZAA' },
+        { category: 'websites', titleKey: 'p64-title', image: 'images/Websites/WHITE BOARD.jpg', liveUrl: 'https://hamouda-10.github.io/White-Board/', repoUrl: 'https://github.com/hamouda-10/White-Board' },
+        { category: 'websites', titleKey: 'p65-title', image: 'images/Websites/XO GAME.jpg', liveUrl: 'https://hamouda-10.github.io/PRO-XO-GAME/', repoUrl: 'https://github.com/hamouda-10/PRO-XO-GAME' },
 
         // UI / Frontend
-        { category: 'websites', titleKey: 'p66-title', image: 'images/Websites/IMAGES.png', liveUrl: 'https://hamouda-10.github.io/IMAGES/', repoUrl: 'https://github.com/hamouda-10/IMAGES' },
-        { category: 'websites', titleKey: 'p67-title', image: 'images/Websites/PLANETS.png', liveUrl: 'https://hamouda-10.github.io/PLANETS/', repoUrl: 'https://github.com/hamouda-10/PLANETS' },
-        { category: 'websites', titleKey: 'p68-title', image: 'images/Websites/SPIRO.png', liveUrl: 'https://hamouda-10.github.io/Spiro-Spatnis-Card/', repoUrl: 'https://github.com/hamouda-10/Spiro-Spatnis-Card' },
-        { category: 'websites', titleKey: 'p69-title', image: 'images/Websites/CANS.png', liveUrl: 'https://hamouda-10.github.io/CANS/', repoUrl: 'https://github.com/hamouda-10/CANS' },
-        { category: 'websites', titleKey: 'p70-title', image: 'images/Websites/MOON.png', liveUrl: 'https://hamouda-10.github.io/MOON/', repoUrl: 'https://github.com/hamouda-10/MOON' },
-        { category: 'websites', titleKey: 'p71-title', image: 'images/Websites/GLASSES LIST.png', liveUrl: 'https://hamouda-10.github.io/GLASSES-MENU/', repoUrl: 'https://github.com/hamouda-10/GLASSES-MENU' },
-        { category: 'websites', titleKey: 'p72-title', image: 'images/Websites/SOCIAL BUTTONS.png', liveUrl: 'https://hamouda-10.github.io/SOCIAL-ICON-BUTTONS/', repoUrl: 'https://github.com/hamouda-10/SOCIAL-ICON-BUTTONS' },
+        { category: 'websites', titleKey: 'p66-title', image: 'images/Websites/IMAGES.jpg', liveUrl: 'https://hamouda-10.github.io/IMAGES/', repoUrl: 'https://github.com/hamouda-10/IMAGES' },
+        { category: 'websites', titleKey: 'p67-title', image: 'images/Websites/PLANETS.jpg', liveUrl: 'https://hamouda-10.github.io/PLANETS/', repoUrl: 'https://github.com/hamouda-10/PLANETS' },
+        { category: 'websites', titleKey: 'p68-title', image: 'images/Websites/SPIRO.jpg', liveUrl: 'https://hamouda-10.github.io/Spiro-Spatnis-Card/', repoUrl: 'https://github.com/hamouda-10/Spiro-Spatnis-Card' },
+        { category: 'websites', titleKey: 'p69-title', image: 'images/Websites/CANS.jpg', liveUrl: 'https://hamouda-10.github.io/CANS/', repoUrl: 'https://github.com/hamouda-10/CANS' },
+        { category: 'websites', titleKey: 'p70-title', image: 'images/Websites/MOON.jpg', liveUrl: 'https://hamouda-10.github.io/MOON/', repoUrl: 'https://github.com/hamouda-10/MOON' },
+        { category: 'websites', titleKey: 'p71-title', image: 'images/Websites/GLASSES LIST.jpg', liveUrl: 'https://hamouda-10.github.io/GLASSES-MENU/', repoUrl: 'https://github.com/hamouda-10/GLASSES-MENU' },
+        { category: 'websites', titleKey: 'p72-title', image: 'images/Websites/SOCIAL BUTTONS.jpg', liveUrl: 'https://hamouda-10.github.io/SOCIAL-ICON-BUTTONS/', repoUrl: 'https://github.com/hamouda-10/SOCIAL-ICON-BUTTONS' },
 
         // Login Designs
-        { category: 'websites', titleKey: 'p73-title', image: 'images/Websites/COLOR LOGIN.png', liveUrl: 'https://hamouda-10.github.io/BLUR-LOGIN/', repoUrl: 'https://github.com/hamouda-10/BLUR-LOGIN/settings/pages' },
-        { category: 'websites', titleKey: 'p74-title', image: 'images/Websites/RED LOGIN.png', liveUrl: 'https://hamouda-10.github.io/RED-LOGIN/', repoUrl: 'https://github.com/hamouda-10/RED-LOGIN' },
-        { category: 'websites', titleKey: 'p75-title', image: 'images/Websites/BLACK LOGIN.png', liveUrl: 'https://hamouda-10.github.io/BLACK-LOGIN/', repoUrl: 'https://github.com/hamouda-10/BLACK-LOGIN' },
-        { category: 'websites', titleKey: 'p76-title', image: 'images/Websites/MAN LOGIN.png', liveUrl: 'https://hamouda-10.github.io/MAN-LOGIN/', repoUrl: 'https://github.com/hamouda-10/MAN-LOGIN' },
-        { category: 'websites', titleKey: 'p77-title', image: 'images/Websites/IOS LOGIN.png', liveUrl: 'https://hamouda-10.github.io/LOGIN-IPHONE/', repoUrl: 'https://github.com/hamouda-10/LOGIN-IPHONE' },
+        { category: 'websites', titleKey: 'p73-title', image: 'images/Websites/COLOR LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/BLUR-LOGIN/', repoUrl: 'https://github.com/hamouda-10/BLUR-LOGIN/settings/pages' },
+        { category: 'websites', titleKey: 'p74-title', image: 'images/Websites/RED LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/RED-LOGIN/', repoUrl: 'https://github.com/hamouda-10/RED-LOGIN' },
+        { category: 'websites', titleKey: 'p75-title', image: 'images/Websites/BLACK LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/BLACK-LOGIN/', repoUrl: 'https://github.com/hamouda-10/BLACK-LOGIN' },
+        { category: 'websites', titleKey: 'p76-title', image: 'images/Websites/MAN LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/MAN-LOGIN/', repoUrl: 'https://github.com/hamouda-10/MAN-LOGIN' },
+        { category: 'websites', titleKey: 'p77-title', image: 'images/Websites/IOS LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/LOGIN-IPHONE/', repoUrl: 'https://github.com/hamouda-10/LOGIN-IPHONE' },
 
         // Small Projects
-        { category: 'websites', titleKey: 'p78-title', image: 'images/Websites/ZOOM.png', liveUrl: 'https://hamouda-10.github.io/ZOOM-WEBSITE/', repoUrl: 'https://github.com/hamouda-10/ZOOM-WEBSITE' }
+        { category: 'websites', titleKey: 'p78-title', image: 'images/Websites/ZOOM.jpg', liveUrl: 'https://hamouda-10.github.io/ZOOM-WEBSITE/', repoUrl: 'https://github.com/hamouda-10/ZOOM-WEBSITE' }
     ];
 
     // Shared project titles used cleanly in both languages (proper names stay consistent across EN/AR)
@@ -628,7 +640,21 @@ document.addEventListener('DOMContentLoaded', () => {
         'p83-title': 'LITHO BUILD',
         'p84-title': 'BERRYWELL',
         'p85-title': 'HALDENN',
-        'p86-title': 'FABLE FIVE'
+        'p86-title': 'FABLE FIVE',
+        'p87-title': 'hot-solar',
+        'p88-title': 'pearl-teaa',
+        'p89-title': 'library-cd',
+        'p90-title': 'glassess',
+        'p91-title': 'bun-cake',
+        'p92-title': 'solvane-science',
+        'p93-title': 'ABDELRAHMAN GAMING STORE',
+        'p94-title': 'cups-juice',
+        'p95-title': 'sapheira',
+        'p96-title': 'kalapa',
+        'p97-title': 'fyelom',
+        'p98-title': 'phosphor-compiling',
+        'p99-title': 'virtualfitt',
+        'p100-title': 'gamr-fatil'
     };
 
     // --- TRANSLATIONS (EN & AR) ---
@@ -639,6 +665,7 @@ document.addEventListener('DOMContentLoaded', () => {
             myName: 'ABDELRAHMAN HAMOUDA',
             'nav-home': 'Home',
             'nav-about': 'About',
+            'nav-services': 'Services',
             'nav-skills': 'Skills',
             'nav-certifications': 'Certifications',
             'nav-portfolio': 'Projects',
@@ -675,6 +702,53 @@ document.addEventListener('DOMContentLoaded', () => {
             'phone-number': '+201201898518',
             'about-military-label': 'Military Service:',
             'military-status': 'Exempted',
+
+            // Services Section
+            'services-eyebrow': 'End-to-End Full-Stack Engineering',
+            'services-heading': 'My Services',
+            'services-intro': 'Complete Full-Stack development from UI/UX and responsive frontends to secure backend systems, databases, RESTful APIs, authentication, integrations, and production deployment.',
+            'srv-hl-0': 'Full-Stack 3D',
+            'srv-hl-1': 'Frontend UI',
+            'srv-hl-2': 'Backend & APIs',
+            'srv-hl-3': 'Database Core',
+            'srv-1-title': 'Full-Stack Web Applications',
+            'srv-1-desc': 'Complete scalable web applications connecting modern responsive frontends with robust backend systems, databases, authentication, APIs, and business logic.',
+            'srv-1-p1': 'End-to-end architecture from UI/UX to database &amp; deployment',
+            'srv-1-p2': 'Role-based authentication, dashboards &amp; admin panels',
+            'srv-1-p3': 'Custom business workflows built for real-world scale',
+            'srv-2-title': 'Frontend Development',
+            'srv-2-desc': 'Modern, responsive, high-performance interfaces with polished UI/UX, animations, reusable components, and RTL/LTR support.',
+            'srv-2-p1': 'Pixel-accurate responsive design across all screen sizes',
+            'srv-2-p2': 'Reusable React &amp; TypeScript component architecture',
+            'srv-2-p3': 'Smooth animations, accessibility &amp; Arabic/English RTL/LTR',
+            'srv-3-title': 'Backend & RESTful APIs',
+            'srv-3-desc': 'Secure and scalable server-side architectures, RESTful APIs, authentication, authorization, database integration, third-party integrations, and business logic.',
+            'srv-3-p1': 'Clean, documented RESTful APIs with strict validation',
+            'srv-3-p2': 'JWT/OAuth security, permissions &amp; session management',
+            'srv-3-p3': 'Payment, email, webhook &amp; third-party service integrations',
+            'srv-4-title': 'Database & System Architecture',
+            'srv-4-desc': 'Design and implementation of reliable database systems, optimized queries, relationships, data structures, and scalable application architecture.',
+            'srv-4-p1': 'Normalized relational schemas, ERD modeling &amp; migrations',
+            'srv-4-p2': 'Indexing, query tuning &amp; high-performance data access',
+            'srv-4-p3': 'Clean layered architecture built for maintainability',
+            'srv-5-title': 'Deployment & Integration',
+            'srv-5-desc': 'Application deployment, API integration, authentication systems, third-party services, hosting configuration, Git workflows, and production-ready solutions.',
+            'srv-5-p1': 'Production hosting, domain/SSL setup &amp; CI/CD pipelines',
+            'srv-5-p2': 'Docker containerization &amp; structured Git/GitHub workflows',
+            'srv-5-p3': 'Speed optimization, monitoring &amp; post-launch maintenance',
+            'workflow-heading': 'How I Work',
+            'wf-1-title': 'Discovery & Planning',
+            'wf-1-desc': 'Understanding goals, requirements, architecture, and clear project milestones.',
+            'wf-2-title': 'UI/UX Design',
+            'wf-2-desc': 'Crafting intuitive layouts, user flows, and modern visual systems tailored to your brand.',
+            'wf-3-title': 'Full-Stack Build',
+            'wf-3-desc': 'Writing clean frontend, backend APIs, and database layers with continuous quality checks.',
+            'wf-4-title': 'Testing & Launch',
+            'wf-4-desc': 'Cross-device testing, speed optimization, live deployment, and post-launch support.',
+            'services-cta-title': 'Ready to build your next project?',
+            'services-cta-desc': 'Let’s turn your idea into a fast, modern, and complete web solution.',
+            'services-cta-primary': 'Start a Project',
+            'services-cta-secondary': 'Explore Projects',
 
             // Skills Categories
             'skills-heading': 'My Skills',
@@ -886,6 +960,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'rcert-10': '<b>English Proficiency (CEFR B2)</b> — The American University in Cairo (AUC) & Middle East University',
 
             'cv-dev-download': 'View My CV',
+            'cv-pdf-download': 'Download CV (PDF)',
 
             // Contact
             'contact-location': 'Location',
@@ -905,6 +980,7 @@ document.addEventListener('DOMContentLoaded', () => {
             myName: 'عبدالرحمن حمودة',
             'nav-home': 'الرئيسية',
             'nav-about': 'عني',
+            'nav-services': 'خدماتي',
             'nav-skills': 'مهاراتي',
             'nav-certifications': 'الشهادات',
             'nav-portfolio': 'مشاريعي',
@@ -941,6 +1017,53 @@ document.addEventListener('DOMContentLoaded', () => {
             'phone-number': '+201201898518',
             'about-military-label': 'الخدمة العسكرية:',
             'military-status': 'معفى',
+
+            // Services Section
+            'services-eyebrow': 'هندسة برمجيات متكاملة من البداية للنهاية',
+            'services-heading': 'خدماتي',
+            'services-intro': 'تطوير Full-Stack متكامل يبدأ من تصميم UI/UX والواجهات المتجاوبة وحتى الأنظمة الخلفية الآمنة، قواعد البيانات، واجهات REST APIs، المصادقة، التكاملات، والنشر الفعلي.',
+            'srv-hl-0': 'العرض الكامل 3D',
+            'srv-hl-1': 'الواجهة الأمامية',
+            'srv-hl-2': 'الخادم و APIs',
+            'srv-hl-3': 'قواعد البيانات',
+            'srv-1-title': 'تطوير تطبيقات ويب متكاملة (Full-Stack)',
+            'srv-1-desc': 'تطبيقات ويب كاملة وقابلة للتوسع تربط بين واجهات أمامية عصرية متجاوبة وأنظمة خلفية قوية وقواعد بيانات ومصادقة آمنة وواجهات APIs ومنطق أعمال متكامل.',
+            'srv-1-p1': 'بناء المشروع كاملًا من UI/UX حتى قواعد البيانات والنشر',
+            'srv-1-p2': 'أنظمة صلاحيات ومصادقة ولوحات تحكم وإدارة متقدمة',
+            'srv-1-p3': 'منطق أعمال مخصص مصمم للأداء العالي وقابلية التوسع',
+            'srv-2-title': 'تطوير الواجهات الأمامية (Frontend)',
+            'srv-2-desc': 'واجهات حديثة ومتجاوبة وعالية الأداء مع تصميم UI/UX متقن، حركات سلسة، مكونات قابلة لإعادة الاستخدام، ودعم كامل للغتين العربية والإنجليزية (RTL/LTR).',
+            'srv-2-p1': 'تصميم متجاوب بدقة عالية مع جميع الشاشات والأجهزة',
+            'srv-2-p2': 'مكونات React و TypeScript منظمة وقابلة لإعادة الاستخدام',
+            'srv-2-p3': 'حركات سلسة وتجربة مستخدم راقية بدعم كامل لـ RTL/LTR',
+            'srv-3-title': 'الأنظمة الخلفية وواجهات RESTful APIs',
+            'srv-3-desc': 'معمارية خوادم آمنة وقابلة للتوسع، واجهات RESTful APIs، أنظمة مصادقة وصلاحيات، ربط قواعد البيانات، تكامل مع الخدمات الخارجية، ومنطق أعمال موثوق.',
+            'srv-3-p1': 'واجهات RESTful APIs نظيفة وموثقة مع تحقق صارم للبيانات',
+            'srv-3-p2': 'حماية JWT/OAuth وإدارة الجلسات والصلاحيات بأعلى أمان',
+            'srv-3-p3': 'ربط بوابات الدفع والبريد والخدمات الخارجية و Webhooks',
+            'srv-4-title': 'قواعد البيانات ومعمارية الأنظمة',
+            'srv-4-desc': 'تصميم وتنفيذ قواعد بيانات موثوقة، تحسين الاستعلامات، بناء العلاقات وهياكل البيانات، وهندسة معمارية قابلة للنمو والتوسع.',
+            'srv-4-p1': 'تصميم جداول وعلاقات مترابطة ومخططات ERD وهجرات منظمة',
+            'srv-4-p2': 'فهرسة وتحسين استعلامات للوصول السريع للبيانات',
+            'srv-4-p3': 'هندسة برمجية متعددة الطبقات سهلة الصيانة والتطوير',
+            'srv-5-title': 'النشر والتكامل البرمجي',
+            'srv-5-desc': 'نشر التطبيقات، ربط واجهات APIs، أنظمة المصادقة، تكامل الخدمات الخارجية، إعداد الاستضافة، سير عمل Git/GitHub، وحلول جاهزة لبيئة الإنتاج.',
+            'srv-5-p1': 'إعداد الاستضافة والنطاق وشهادات SSL وخطوط CI/CD',
+            'srv-5-p2': 'حزم Docker وتنظيم العمل عبر Git و GitHub باحترافية',
+            'srv-5-p3': 'تحسين سرعة التحميل والمراقبة والدعم الفني بعد الإطلاق',
+            'workflow-heading': 'آلية العمل',
+            'wf-1-title': 'التحليل والتخطيط',
+            'wf-1-desc': 'فهم أهداف المشروع والمتطلبات الفنية وتحديد البنية المناسبة وخطة التنفيذ بوضوح.',
+            'wf-2-title': 'تصميم UI/UX',
+            'wf-2-desc': 'تصميم واجهات جذابة وتجربة استخدام سلسة متوافقة مع هوية المشروع.',
+            'wf-3-title': 'التطوير المتكامل',
+            'wf-3-desc': 'برمجة الواجهات الأمامية والنظام الخلفي وقواعد البيانات بكود نظيف وقابل للتطوير.',
+            'wf-4-title': 'الاختبار والإطلاق',
+            'wf-4-desc': 'اختبار شامل على مختلف الأجهزة وتحسين السرعة ثم النشر المباشر والمتابعة.',
+            'services-cta-title': 'هل لديك فكرة أو مشروع تريد تنفيذه؟',
+            'services-cta-desc': 'دعنا نحوّل فكرتك إلى موقع أو تطبيق ويب سريع وعصري ومتكامل.',
+            'services-cta-primary': 'ابدأ مشروعك الآن',
+            'services-cta-secondary': 'تصفح المشاريع',
 
             // Skills Categories
             'skills-heading': 'مهاراتي',
@@ -1152,6 +1275,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'rcert-10': '<b>إتقان اللغة الإنجليزية (CEFR B2)</b> — الجامعة الأمريكية بالقاهرة (AUC) وجامعة الشرق الأوسط',
 
             'cv-dev-download': 'مشاهدة السيرة الذاتية',
+            'cv-pdf-download': 'تحميل السيرة الذاتية (PDF)',
 
             // Contact
             'contact-location': 'الموقع',
@@ -1180,7 +1304,8 @@ document.addEventListener('DOMContentLoaded', () => {
             'p9-title', 'p29-title', 'p30-title', 'p31-title', 'p32-title', 'p33-title',
             'p34-title', 'p35-title', 'p36-title', 'p37-title', 'p66-title', 'p67-title',
             'p68-title', 'p69-title', 'p70-title', 'p71-title', 'p72-title', 'p80-title',
-            'p82-title', 'p85-title', 'p86-title'
+            'p82-title', 'p85-title', 'p86-title', 'p87-title', 'p88-title', 'p89-title',
+            'p90-title', 'p91-title', 'p95-title', 'p98-title'
         ]),
         ui: new Set([
             'p47-title', 'p50-title', 'p73-title', 'p74-title', 'p75-title', 'p76-title',
@@ -1218,7 +1343,38 @@ document.addEventListener('DOMContentLoaded', () => {
                 entry.target.classList.add('visible');
             }
         });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.01 });
+
+    // --- IMAGE PRELOAD CACHE (ZERO-WAIT VIEWING) ---
+    const preloadedImageCache = new Map();
+    const preloadImage = (url) => {
+        if (!url || preloadedImageCache.has(url)) return preloadedImageCache.get(url);
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = url;
+        preloadedImageCache.set(url, img);
+        return img;
+    };
+
+    const warmPreloadAssetsInBackground = () => {
+        const queue = [
+            ...certifications.map(c => c.thumbnail),
+            ...certifications.map(c => c.image),
+            ...portfolioData.slice(0, 16).map(p => p.image)
+        ];
+        let idx = 0;
+        const schedule = window.requestIdleCallback || ((fn) => setTimeout(fn, 60));
+        const pump = () => {
+            const batchEnd = Math.min(idx + 4, queue.length);
+            for (; idx < batchEnd; idx++) {
+                preloadImage(queue[idx]);
+            }
+            if (idx < queue.length) {
+                schedule(pump);
+            }
+        };
+        schedule(pump);
+    };
 
     // --- VIEW-ONLY PROTECTED CERTIFICATE VIEWER ---
     // NOTE: Frontend protections prevent direct downloading, right-clicking, dragging,
@@ -1229,33 +1385,33 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!cert || !viewerModal || !certViewerImage) return;
 
         state.viewerOpen = true;
-        viewerModal.style.display = 'flex';
-        certViewerLoader.style.display = 'block';
-        certViewerImage.classList.remove('is-loaded');
-
         const lang = state.language;
         certViewerImage.alt = translations[lang]?.[cert.titleKey] || 'Certificate';
 
-        certViewerImage.onload = () => {
-            certViewerLoader.style.display = 'none';
-            certViewerImage.classList.add('is-loaded');
-        };
+        const cached = preloadImage(cert.image);
+        if (cached && cached.complete && cached.naturalWidth > 0) {
+            certViewerImage.src = cert.image;
+        } else {
+            // Instant preview from already-rendered thumbnail, then seamless swap to full-res
+            certViewerImage.src = cert.thumbnail;
+            const fullLoader = new Image();
+            fullLoader.decoding = 'async';
+            fullLoader.onload = () => {
+                if (state.viewerOpen) {
+                    certViewerImage.src = cert.image;
+                }
+            };
+            fullLoader.src = cert.image;
+        }
 
-        certViewerImage.onerror = () => {
-            certViewerLoader.style.display = 'none';
-        };
-
-        // Load original full-resolution certificate asset without compression or transform
-        certViewerImage.src = cert.image;
+        viewerModal.style.display = 'flex';
     };
 
     const closeCertificateViewer = () => {
         if (!viewerModal || !certViewerImage) return;
         state.viewerOpen = false;
         viewerModal.style.display = 'none';
-        certViewerLoader.style.display = 'none';
-        certViewerImage.classList.remove('is-loaded');
-        certViewerImage.src = '';
+        certViewerImage.removeAttribute('src');
     };
 
     // Block contextmenu, drag, selection, copy, and pinch/ctrl-wheel zoom inside certificate viewer
@@ -1321,10 +1477,14 @@ document.addEventListener('DOMContentLoaded', () => {
         htmlElement.classList.toggle('dark', theme === 'dark');
     }
 
+    let skillsRendered = false;
     function populateSkills() {
         if (!skillsContainer) return;
+        if (skillsRendered) return;
+        skillsRendered = true;
+
         const lang = state.language;
-        skillsContainer.innerHTML = '';
+        const frag = document.createDocumentFragment();
 
         skillsData.forEach(group => {
             const groupEl = document.createElement('div');
@@ -1333,7 +1493,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const cardsHtml = group.items.map(skill => {
                 const label = translations[lang]?.[skill.key] || skill.key;
                 const visualHtml = skill.iconUrl
-                    ? `<img src="${skill.iconUrl}" alt="${label}" class="skill-logo${skill.invert ? ' skill-logo-invert' : ''}" loading="lazy" draggable="false">`
+                    ? `<img src="${skill.iconUrl}" alt="${label}" class="skill-logo${skill.invert ? ' skill-logo-invert' : ''}" loading="lazy" decoding="async" draggable="false">`
                     : `<i class="${skill.faIcon}" aria-hidden="true"></i>`;
 
                 return `
@@ -1349,25 +1509,20 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="skills-grid">${cardsHtml}</div>
             `;
 
-            skillsContainer.appendChild(groupEl);
+            frag.appendChild(groupEl);
         });
+
+        skillsContainer.innerHTML = '';
+        skillsContainer.appendChild(frag);
     }
 
-    function populateCertifications(filter = state.certFilter) {
-        if (!certGrid) return;
-        state.certFilter = filter;
-        certGrid.innerHTML = '';
+    let certCardNodes = [];
+    function ensureCertificationsRendered() {
+        if (!certGrid || certCardNodes.length > 0) return;
         const lang = state.language;
+        const frag = document.createDocumentFragment();
 
-        const filteredCerts = filter === 'all'
-            ? certifications
-            : certifications.filter(c => c.filterGroup === filter);
-
-        if (certsCountNumber) {
-            certsCountNumber.textContent = filteredCerts.length;
-        }
-
-        filteredCerts.forEach(cert => {
+        certifications.forEach(cert => {
             const title = translations[lang]?.[cert.titleKey] || cert.titleKey;
             const org = translations[lang]?.[cert.organizationKey] || '';
             const category = translations[lang]?.[cert.categoryKey] || '';
@@ -1377,18 +1532,18 @@ document.addEventListener('DOMContentLoaded', () => {
             const logoList = cert.logos || [{ src: cert.logo, alt: org }];
             const logosHtml = logoList.map(item => `
                 <div class="cert-org-logo-wrap${item.wide ? ' is-wide' : ''}">
-                    <img src="${item.src}" alt="${item.alt || org}" class="cert-org-logo" loading="lazy" draggable="false" onerror="this.parentElement.style.display='none'">
+                    <img src="${item.src}" alt="${item.alt || org}" class="cert-org-logo" loading="lazy" decoding="async" draggable="false" onerror="this.parentElement.style.display='none'">
                 </div>
             `).join('');
 
             const card = document.createElement('div');
             card.className = 'cert-card';
+            card.dataset.filterGroup = cert.filterGroup || 'dev';
+            card.dataset.certId = cert.id;
 
-            // Note: No direct image URL or <a> href is exposed on the card trigger;
-            // only data-cert-id is stored and resolved internally on click.
             card.innerHTML = `
                 <div class="cert-card-preview" data-cert-id="${cert.id}" role="button" tabindex="0" aria-label="${title}">
-                    <img src="${cert.thumbnail}" alt="${title}" loading="lazy" draggable="false" />
+                    <img src="${cert.thumbnail}" alt="${title}" loading="lazy" decoding="async" draggable="false" />
                     <div class="cert-preview-shield" aria-hidden="true"></div>
                 </div>
                 <div class="cert-card-header">
@@ -1412,41 +1567,43 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             `;
 
-            certGrid.appendChild(card);
+            certCardNodes.push(card);
+            frag.appendChild(card);
         });
+
+        certGrid.innerHTML = '';
+        certGrid.appendChild(frag);
     }
 
-    function populatePortfolio(filter = state.portfolioFilter, searchQuery = state.portfolioSearch) {
-        if (!portfolioGrid) return;
-        state.portfolioFilter = filter;
-        state.portfolioSearch = searchQuery;
+    function populateCertifications(filter = state.certFilter) {
+        if (!certGrid) return;
+        state.certFilter = filter;
+        ensureCertificationsRendered();
 
-        portfolioGrid.innerHTML = '';
-
-        const currentLang = state.language;
-        const normalizedQuery = searchQuery.trim().toLowerCase();
-
-        const filteredData = portfolioData.filter(item => {
-            const matchesGroup = filter === 'all' || filter === 'websites'
-                ? true
-                : getProjectGroup(item.titleKey) === filter;
-            if (!matchesGroup) return false;
-            if (!normalizedQuery) return true;
-            const title = (translations[currentLang]?.[item.titleKey] || translations.en[item.titleKey] || '').toLowerCase();
-            return title.includes(normalizedQuery);
+        let visibleCount = 0;
+        certCardNodes.forEach(card => {
+            const show = filter === 'all' || card.dataset.filterGroup === filter;
+            card.style.display = show ? '' : 'none';
+            if (show) visibleCount++;
         });
 
-        if (projectsCountNumber) {
-            projectsCountNumber.textContent = filteredData.length;
+        if (certsCountNumber) {
+            certsCountNumber.textContent = visibleCount;
         }
+    }
 
-        if (portfolioEmptyMsg) {
-            portfolioEmptyMsg.style.display = filteredData.length === 0 ? 'block' : 'none';
-        }
+    let portfolioCardNodes = [];
+    function ensurePortfolioRendered() {
+        if (!portfolioGrid || portfolioCardNodes.length > 0) return;
+        const currentLang = state.language;
+        const frag = document.createDocumentFragment();
 
-        filteredData.forEach(item => {
+        portfolioData.forEach((item, index) => {
             const portfolioItem = document.createElement('div');
             portfolioItem.className = 'portfolio-item';
+            portfolioItem.dataset.group = getProjectGroup(item.titleKey);
+            portfolioItem.dataset.titleKey = item.titleKey;
+
             const title = translations[currentLang]?.[item.titleKey] || translations.en[item.titleKey] || '';
             let linksHtml = '';
 
@@ -1466,13 +1623,52 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>`;
             }
 
+            const loadingAttr = index < 12 ? 'eager' : 'lazy';
             portfolioItem.innerHTML = `
-                <img src="${item.image}" alt="${title}" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/400x250/111113/C9A23F?text=Image+Not+Found';">
+                <img src="${item.image}" alt="${title}" loading="${loadingAttr}" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/400x250/111113/DAA520?text=Image+Not+Found';">
                 <div class="portfolio-overlay">
                     ${linksHtml}
                 </div>`;
-            portfolioGrid.appendChild(portfolioItem);
+
+            portfolioCardNodes.push(portfolioItem);
+            frag.appendChild(portfolioItem);
         });
+
+        portfolioGrid.innerHTML = '';
+        portfolioGrid.appendChild(frag);
+    }
+
+    function populatePortfolio(filter = state.portfolioFilter, searchQuery = state.portfolioSearch) {
+        if (!portfolioGrid) return;
+        state.portfolioFilter = filter;
+        state.portfolioSearch = searchQuery;
+        ensurePortfolioRendered();
+
+        const currentLang = state.language;
+        const normalizedQuery = searchQuery.trim().toLowerCase();
+        let visibleCount = 0;
+
+        portfolioCardNodes.forEach(card => {
+            const matchesGroup = filter === 'all' || filter === 'websites'
+                ? true
+                : card.dataset.group === filter;
+            let show = matchesGroup;
+            if (show && normalizedQuery) {
+                const titleKey = card.dataset.titleKey;
+                const title = (translations[currentLang]?.[titleKey] || translations.en[titleKey] || '').toLowerCase();
+                show = title.includes(normalizedQuery);
+            }
+            card.style.display = show ? '' : 'none';
+            if (show) visibleCount++;
+        });
+
+        if (projectsCountNumber) {
+            projectsCountNumber.textContent = visibleCount;
+        }
+
+        if (portfolioEmptyMsg) {
+            portfolioEmptyMsg.style.display = visibleCount === 0 ? 'block' : 'none';
+        }
     }
 
     function startTypingAnimation() {
@@ -1515,6 +1711,10 @@ document.addEventListener('DOMContentLoaded', () => {
         htmlElement.lang = lang;
         htmlElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
 
+        populateSkills();
+        populateCertifications(state.certFilter);
+        populatePortfolio(state.portfolioFilter, state.portfolioSearch);
+
         getAllElems('[data-key]').forEach(element => {
             const key = element.dataset.key;
             const translation = translations[lang]?.[key];
@@ -1527,16 +1727,173 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        populateSkills();
-        populateCertifications(state.certFilter);
-        populatePortfolio(state.portfolioFilter, state.portfolioSearch);
-
         const typingSource = translations[lang]['typing-words'];
         state.typing.words = Array.isArray(typingSource) ? typingSource : String(typingSource).split(',');
         state.typing.wordIndex = 0;
         state.typing.charIndex = 0;
         state.typing.isDeleting = false;
         startTypingAnimation();
+
+        if (services3dController && typeof services3dController.syncRtlLayout === 'function') {
+            services3dController.syncRtlLayout();
+        }
+    }
+
+    // --- MY SERVICES: LAZY-LOADED 3D HERO + STAGGERED REVEAL + 3D HOVER TILT ---
+    let services3dController = null;
+    let services3dLoadingPromise = null;
+    let servicesRevealObserver = null;
+    let servicesTiltBound = false;
+    const prefersReducedMotion = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function ensureServices3D() {
+        if (services3dController) {
+            return Promise.resolve(services3dController);
+        }
+        if (services3dLoadingPromise) {
+            return services3dLoadingPromise;
+        }
+        const canvasMount = getElem('#services-3d-canvas');
+        if (!canvasMount) return Promise.resolve(null);
+
+        services3dLoadingPromise = import('/Scripts/services3d.js?v=202607')
+            .then((mod) => {
+                if (mod && typeof mod.createServices3DHero === 'function') {
+                    services3dController = mod.createServices3DHero(canvasMount);
+                }
+                return services3dController;
+            })
+            .catch(() => null);
+
+        return services3dLoadingPromise;
+    }
+
+    let services3dLayerBound = false;
+    function bindServices3DLayerControls() {
+        if (services3dLayerBound) return;
+        services3dLayerBound = true;
+        const layerBtns = getAllElems('[data-3d-layer]');
+        layerBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const layer = btn.getAttribute('data-3d-layer');
+                layerBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+                ensureServices3D().then((ctrl) => {
+                    if (ctrl && typeof ctrl.focusLayer === 'function') {
+                        ctrl.focusLayer(layer);
+                    }
+                });
+            });
+        });
+    }
+
+    function bindServiceCardHoverTilt() {
+        if (servicesTiltBound || prefersReducedMotion) return;
+        if (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) return;
+        servicesTiltBound = true;
+
+        getAllElems('#services .service-card').forEach((card) => {
+            card.addEventListener('pointermove', (e) => {
+                if (!card.classList.contains('is-revealed')) return;
+                const rect = card.getBoundingClientRect();
+                if (!rect.width || !rect.height) return;
+                const x = (e.clientX - rect.left) / rect.width;
+                const y = (e.clientY - rect.top) / rect.height;
+                const tiltY = ((x - 0.5) * 8).toFixed(2);
+                const tiltX = ((0.5 - y) * 8).toFixed(2);
+                card.style.setProperty('--tilt-x', `${tiltX}deg`);
+                card.style.setProperty('--tilt-y', `${tiltY}deg`);
+                card.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`);
+                card.style.setProperty('--my', `${(y * 100).toFixed(1)}%`);
+            }, { passive: true });
+
+            card.addEventListener('pointerleave', () => {
+                card.style.setProperty('--tilt-x', '0deg');
+                card.style.setProperty('--tilt-y', '0deg');
+            }, { passive: true });
+        });
+    }
+
+    let servicesScrollFallbackBound = false;
+    function revealVisibleServicesElements() {
+        const servicesSec = getElem('#services');
+        if (!servicesSec || !servicesSec.classList.contains('active')) return;
+        const viewRect = servicesSec.getBoundingClientRect();
+        servicesSec.querySelectorAll('.service-reveal:not(.is-revealed)').forEach((el) => {
+            const r = el.getBoundingClientRect();
+            if (r.top < viewRect.bottom + 120 && r.bottom > viewRect.top - 40) {
+                el.classList.add('is-revealed');
+            }
+        });
+    }
+
+    function triggerServicesReveal() {
+        const servicesSec = getElem('#services');
+        if (!servicesSec) return;
+        const revealEls = servicesSec.querySelectorAll('.service-reveal');
+        if (!revealEls.length) return;
+
+        if (servicesRevealObserver) {
+            servicesRevealObserver.disconnect();
+            servicesRevealObserver = null;
+        }
+
+        if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
+            revealEls.forEach((el) => el.classList.add('is-revealed'));
+            return;
+        }
+
+        revealEls.forEach((el) => el.classList.remove('is-revealed'));
+
+        servicesRevealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-revealed');
+                    servicesRevealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            root: servicesSec,
+            threshold: 0.01,
+            rootMargin: '0px 0px 120px 0px',
+        });
+
+        if (!servicesScrollFallbackBound) {
+            servicesScrollFallbackBound = true;
+            servicesSec.addEventListener('scroll', revealVisibleServicesElements, { passive: true });
+        }
+
+        requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+                revealEls.forEach((el) => servicesRevealObserver.observe(el));
+                revealVisibleServicesElements();
+            });
+        });
+
+        setTimeout(() => {
+            revealVisibleServicesElements();
+        }, 350);
+    }
+
+    function activateServicesExperience(fromClick) {
+        const servicesSec = getElem('#services');
+        if (servicesSec && fromClick) {
+            servicesSec.scrollTop = 0;
+        }
+        bindServices3DLayerControls();
+        bindServiceCardHoverTilt();
+        triggerServicesReveal();
+        ensureServices3D().then((ctrl) => {
+            if (ctrl && state.activeSection === 'services') {
+                ctrl.triggerEntrance();
+            }
+        });
+    }
+
+    function pauseServicesExperience() {
+        if (services3dController && typeof services3dController.pause === 'function') {
+            services3dController.pause();
+        }
     }
 
     function setSidebarOpen(isOpen) {
@@ -1550,19 +1907,34 @@ document.addEventListener('DOMContentLoaded', () => {
     function setActiveSection(sectionId, fromClick = false) {
         state.activeSection = sectionId;
         localStorage.setItem('activeSection', sectionId);
+        document.body.classList.toggle('non-home-active', sectionId !== 'home');
         navButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.section === sectionId));
-        sections.forEach(sec => sec.classList.toggle('active', sec.id === sectionId));
+        let activeSec = null;
+        sections.forEach(sec => {
+            const isMatch = sec.id === sectionId;
+            sec.classList.toggle('active', isMatch);
+            if (isMatch) activeSec = sec;
+        });
+
+        if (activeSec) {
+            if (fromClick) {
+                activeSec.scrollTop = 0;
+            }
+            activeSec.querySelectorAll('.scroll-animation').forEach(el => el.classList.add('visible'));
+        }
+
+        if (sectionId === 'services') {
+            activateServicesExperience(fromClick);
+        } else {
+            pauseServicesExperience();
+        }
+
         if (fromClick && window.innerWidth <= 1024) {
             setSidebarOpen(false);
         }
     }
 
     // --- EVENT LISTENERS ---
-    window.addEventListener('load', () => {
-        loader.style.opacity = '0';
-        setTimeout(() => loader.style.display = 'none', 500);
-        initialize();
-    });
 
     langToggle.addEventListener('click', () => {
         const newLang = state.language === 'en' ? 'ar' : 'en';
@@ -1573,6 +1945,16 @@ document.addEventListener('DOMContentLoaded', () => {
         button.addEventListener('click', (e) => {
             e.preventDefault();
             setActiveSection(button.dataset.section, true);
+        });
+    });
+
+    getAllElems('[data-go-section]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const target = btn.dataset.goSection;
+            if (target) {
+                setActiveSection(target, true);
+            }
         });
     });
 
@@ -1656,6 +2038,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (certGrid) {
+        // Warm-preload full-resolution certificate immediately on hover/touch for instant 0ms opening
+        const warmCertOnInteract = (e) => {
+            const card = e.target.closest('.cert-card[data-cert-id]');
+            if (!card) return;
+            const cert = certifications.find(item => item.id === card.dataset.certId);
+            if (cert) preloadImage(cert.image);
+        };
+        certGrid.addEventListener('pointerover', warmCertOnInteract, { passive: true });
+        certGrid.addEventListener('touchstart', warmCertOnInteract, { passive: true });
+
         certGrid.addEventListener('click', (e) => {
             const trigger = e.target.closest('[data-cert-id]');
             if (trigger) {
@@ -1768,10 +2160,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     getAllElems('.scroll-animation').forEach(el => scrollObserver.observe(el));
 
-    // --- INITIALIZATION ---
+    // --- INSTANT INITIALIZATION (NO LOADER BLOCKING) ---
     function initialize() {
         applyTheme(state.theme);
         updateContent(state.language);
         setActiveSection(state.activeSection);
+        warmPreloadAssetsInBackground();
     }
+
+    initialize();
 });
