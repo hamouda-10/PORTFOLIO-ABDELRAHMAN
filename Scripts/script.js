@@ -457,6 +457,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p87-title', image: '/assets/aistudio/image_6beacf90.png', liveUrl: 'https://hot-solar.ai.studio', repoUrl: 'https://github.com/hamouda-10/hot-solar' },
         { category: 'websites', titleKey: 'p95-title', image: '/assets/aistudio/image_76f814a0.png', liveUrl: 'https://sapheira.ai.studio', repoUrl: 'https://github.com/hamouda-10/sapheira' },
         { category: 'websites', titleKey: 'p88-title', image: '/assets/aistudio/image_c3793432.png', liveUrl: 'https://pearl-teaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/pearl-teaa' },
+        { category: 'websites', titleKey: 'p101-title', image: '/assets/aistudio/image_01e9064d.png', liveUrl: 'https://como-matcha.ai.studio', repoUrl: 'https://github.com/hamouda-10/como-matcha' },
         { category: 'websites', titleKey: 'p10-title', image: 'images/Websites/bokhor.jpg', liveUrl: 'https://bokhor.ai.studio', repoUrl: 'https://github.com/hamouda-10/bokhor' },
         { category: 'websites', titleKey: 'p93-title', image: '/assets/aistudio/image_016ab65b.png', liveUrl: 'https://abdelrahman-gaming-store.ai.studio', repoUrl: 'https://github.com/hamouda-10/ABDELRAHMAN-GAMING-STORE' },
         { category: 'websites', titleKey: 'p11-title', image: 'images/Websites/Frostgate Russia.jpg', liveUrl: 'https://frostgate-russia.ai.studio', repoUrl: 'https://github.com/hamouda-10/Frostgate-Russia' },
@@ -654,7 +655,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'p97-title': 'fyelom',
         'p98-title': 'phosphor-compiling',
         'p99-title': 'virtualfitt',
-        'p100-title': 'gamr-fatil'
+        'p100-title': 'gamr-fatil',
+        'p101-title': 'como-matcha'
     };
 
     // --- TRANSLATIONS (EN & AR) ---
@@ -672,13 +674,14 @@ document.addEventListener('DOMContentLoaded', () => {
             'nav-cvs': 'Resume',
             'nav-contact': 'Contact',
             'lang-toggle-text': 'AR',
+            'site-visits-label': 'Site Visits',
             'home-prefix': '',
             'home-welcome': "Welcome, I'm",
             'typing-words': [
                 'Full-Stack Developer | Frontend | Backend | UI/UX',
                 'React · Node.js · PHP (Laravel) · .NET (C#)',
                 'RESTful APIs · Databases · Auth · Deployment',
-                '30+ Websites & Web Solutions for Real Clients'
+                '45+ Websites & Web Solutions for Real Clients'
             ],
             'home-tagline': 'I build complete web solutions from UI/UX and frontend to backend, APIs, databases, authentication, and deployment.',
 
@@ -689,12 +692,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 <p>I’m a Full-Stack Web Developer and UI/UX Designer passionate about building complete, scalable, and user-focused digital experiences. I work across both frontend and backend development, transforming ideas into fully functional web applications from concept and interface design to APIs, databases, authentication, deployment, and optimization.</p>
                 <p>My experience includes building responsive and modern interfaces using HTML5, CSS3, JavaScript, TypeScript, React, Bootstrap, and Tailwind CSS, while developing powerful backend systems using Node.js, Express.js, PHP, Laravel, C#, and .NET technologies.</p>
                 <p>I also have hands-on experience with database design and management, RESTful APIs, Git/GitHub, cloud technologies, system integration, testing, debugging, and software architecture. I focus on writing clean, maintainable code and creating reliable applications with intuitive user experiences.</p>
-                <p>I have worked on real-world projects and delivered <strong>30+ websites and web solutions for real clients</strong>, combining technical development with UI/UX thinking to deliver complete solutions rather than isolated frontend or backend components.</p>
+                <p>I have worked on real-world projects and delivered <strong>45+ websites and web solutions for real clients</strong>, combining technical development with UI/UX thinking to deliver complete solutions rather than isolated frontend or backend components.</p>
             `,
             'about-role-label': 'Role:',
             'about-role': 'Full-Stack Web Developer & UI/UX Designer',
             'about-clients-label': 'Client Delivery:',
-            'about-clients': '30+ Real Client Websites & Web Solutions',
+            'about-clients': '45+ Real Client Websites & Web Solutions',
             'about-city-label': 'City:',
             'about-city': 'Banha, Egypt',
             'about-email-label': 'Email:',
@@ -911,12 +914,12 @@ document.addEventListener('DOMContentLoaded', () => {
             // Resume
             'resume-role-title': 'Full-Stack Developer | Frontend Developer | Backend Developer | UI/UX Designer',
             'resume-core-statement': 'Building complete end-to-end web applications from UI/UX design and responsive frontends to RESTful APIs, databases, authentication, testing, and cloud deployment.',
-            'resume-client-milestone': '30+ Websites & Web Solutions Delivered for Real Clients',
+            'resume-client-milestone': '45+ Websites & Web Solutions Delivered for Real Clients',
 
             'exp-fullstack-date': '2024 - Present',
             'exp-fullstack-title': 'Full-Stack Web Developer & UI/UX Designer',
             'exp-fullstack-company': 'Client Projects & Independent Delivery (Freelancer, Mostaql, Direct Clients)',
-            'exp-fullstack-d1': 'Delivered <b>30+ production websites and custom web solutions for real clients</b> across business, e-commerce, healthcare, education, and SaaS domains.',
+            'exp-fullstack-d1': 'Delivered <b>45+ production websites and custom web solutions for real clients</b> across business, e-commerce, healthcare, education, and SaaS domains.',
             'exp-fullstack-d2': 'Designed intuitive UI/UX wireframes and built responsive interfaces with HTML5, CSS3, JavaScript, TypeScript, React, Bootstrap, and Tailwind CSS.',
             'exp-fullstack-d3': 'Engineered backend architectures, RESTful APIs, and authentication & authorization flows using Node.js, Express.js, PHP (Laravel), C#, .NET, and ASP.NET Core.',
             'exp-fullstack-d4': 'Architected and optimized relational databases (MySQL, PostgreSQL, MS SQL Server), managed Git/GitHub workflows, tested APIs via Postman, and handled deployment.',
@@ -988,13 +991,14 @@ document.addEventListener('DOMContentLoaded', () => {
             'nav-cvs': 'السيرة الذاتية',
             'nav-contact': 'تواصل',
             'lang-toggle-text': 'EN',
+            'site-visits-label': 'زيارات الموقع',
             'home-prefix': '',
             'home-welcome': 'أهلاً بك، أنا',
             'typing-words': [
                 'مطور Full-Stack | واجهات أمامية | خلفية | UI/UX',
                 'React · Node.js · PHP (Laravel) · .NET (C#)',
                 'واجهات REST APIs · قواعد البيانات · المصادقة · النشر',
-                'أكثر من 30 موقعًا وحلًا رقميًا لعملاء حقيقيين'
+                'أكثر من 45 موقعًا وحلًا رقميًا لعملاء حقيقيين'
             ],
             'home-tagline': 'أبني حلول ويب متكاملة من تصميم واجهات وتجربة المستخدم (UI/UX) والواجهات الأمامية إلى الأنظمة الخلفية، واجهات APIs، قواعد البيانات، المصادقة، والنشر.',
 
@@ -1005,12 +1009,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 <p>أنا مطور ويب متكامل (Full-Stack Web Developer) ومصمم واجهات وتجربة مستخدم (UI/UX Designer)، شغوف ببناء تجارب رقمية متكاملة وقابلة للتوسع تركز على المستخدم. أعمل عبر كل من الواجهات الأمامية والأنظمة الخلفية، وأحوّل الأفكار إلى تطبيقات ويب متكاملة بدايةً من التخطيط وتصميم الواجهات وحتى واجهات APIs وقواعد البيانات والمصادقة والنشر وتحسين الأداء.</p>
                 <p>تشمل خبرتي بناء واجهات حديثة ومتجاوبة باستخدام HTML5 وCSS3 وJavaScript وTypeScript وReact وBootstrap وTailwind CSS، مع تطوير أنظمة خلفية قوية باستخدام Node.js وExpress.js وPHP وLaravel وC# وتقنيات .NET.</p>
                 <p>أمتلك أيضًا خبرة عملية في تصميم وإدارة قواعد البيانات، وبناء واجهات RESTful APIs، وإدارة الإصدارات عبر Git/GitHub، وتقنيات السحابة، وربط الأنظمة، والاختبار وإصلاح الأخطاء، وهندسة البرمجيات. أركز على كتابة كود نظيف قابل للصيانة وتقديم تطبيقات موثوقة بتجربة مستخدم سلسة.</p>
-                <p>عملت على مشاريع واقعية وقدّمت <strong>أكثر من 30 موقعًا وحلًا برمجيًا لعملاء حقيقيين</strong>، جامعًا بين التطوير البرمجي المتكامل وتفكير UI/UX لتسليم حلول شاملة من البداية للنهاية.</p>
+                <p>عملت على مشاريع واقعية وقدّمت <strong>أكثر من 45 موقعًا وحلًا برمجيًا لعملاء حقيقيين</strong>، جامعًا بين التطوير البرمجي المتكامل وتفكير UI/UX لتسليم حلول شاملة من البداية للنهاية.</p>
             `,
             'about-role-label': 'التخصص:',
             'about-role': 'مطور ويب متكامل (Full-Stack) ومصمم UI/UX',
             'about-clients-label': 'مشاريع العملاء:',
-            'about-clients': 'أكثر من 30 موقعًا وحلًا رقميًا لعملاء حقيقيين',
+            'about-clients': 'أكثر من 45 موقعًا وحلًا رقميًا لعملاء حقيقيين',
             'about-city-label': 'المدينة:',
             'about-city': 'بنها، مصر',
             'about-email-label': 'البريد الإلكتروني:',
@@ -1227,12 +1231,12 @@ document.addEventListener('DOMContentLoaded', () => {
             // Resume
             'resume-role-title': 'مطور Full-Stack | مطور واجهات أمامية | مطور واجهات خلفية | مصمم UI/UX',
             'resume-core-statement': 'بناء تطبيقات ويب متكاملة من البداية للنهاية، بدءًا من تصميم UI/UX والواجهات الأمامية المتجاوبة وحتى واجهات REST APIs وقواعد البيانات والمصادقة والاختبار والنشر السحابي.',
-            'resume-client-milestone': 'أكثر من 30 موقعًا وحلًا رقميًا تم تسليمها لعملاء حقيقيين',
+            'resume-client-milestone': 'أكثر من 45 موقعًا وحلًا رقميًا تم تسليمها لعملاء حقيقيين',
 
             'exp-fullstack-date': '2024 - الآن',
             'exp-fullstack-title': 'مطور ويب متكامل (Full-Stack) ومصمم UI/UX',
             'exp-fullstack-company': 'مشاريع عملاء وعمل حر (Freelancer، مستقل، وعملاء مباشرين)',
-            'exp-fullstack-d1': 'تسليم <b>أكثر من 30 موقعًا وحلًا برمجيًا فعليًا لعملاء حقيقيين</b> في مجالات الأعمال والتجارة الإلكترونية والعيادات والتعليم ومنصات الويب.',
+            'exp-fullstack-d1': 'تسليم <b>أكثر من 45 موقعًا وحلًا برمجيًا فعليًا لعملاء حقيقيين</b> في مجالات الأعمال والتجارة الإلكترونية والعيادات والتعليم ومنصات الويب.',
             'exp-fullstack-d2': 'تصميم واجهات وتجربة مستخدم (UI/UX) وتطوير واجهات متجاوبة باستخدام HTML5 وCSS3 وJavaScript وTypeScript وReact وBootstrap وTailwind CSS.',
             'exp-fullstack-d3': 'تطوير الأنظمة الخلفية وواجهات RESTful APIs وأنظمة المصادقة والصلاحيات باستخدام Node.js وExpress.js وPHP (Laravel) وC# و.NET وASP.NET Core.',
             'exp-fullstack-d4': 'تصميم وتحسين قواعد البيانات (MySQL وPostgreSQL وMS SQL Server)، وإدارة الإصدارات عبر Git/GitHub، واختبار APIs عبر Postman، والنشر الفعلي.',
@@ -1307,7 +1311,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'p34-title', 'p35-title', 'p36-title', 'p37-title', 'p66-title', 'p67-title',
             'p68-title', 'p69-title', 'p70-title', 'p71-title', 'p72-title', 'p80-title',
             'p82-title', 'p85-title', 'p86-title', 'p87-title', 'p88-title', 'p89-title',
-            'p90-title', 'p91-title', 'p95-title', 'p98-title'
+            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title'
         ]),
         ui: new Set([
             'p47-title', 'p50-title', 'p73-title', 'p74-title', 'p75-title', 'p76-title',

@@ -33,9 +33,18 @@ function sendGzippedVendorJs(req, res, baseDir) {
 app.use('/vendor/three/addons', (req, res) => sendGzippedVendorJs(req, res, threeAddonsDir));
 app.use('/vendor/three', (req, res) => sendGzippedVendorJs(req, res, threeBuildDir));
 
-// Prevent serving server/config files as static assets
+// Prevent serving server/config/security-audit files as static assets
 app.use((req, res, next) => {
-  const blocked = ['/server.js', '/package.json', '/package-lock.json', '/metadata.json'];
+  const blocked = [
+    '/server.js',
+    '/package.json',
+    '/package-lock.json',
+    '/metadata.json',
+    '/firestore.rules',
+    '/firebase-blueprint.json',
+    '/security_spec.md',
+    '/eslint.config.mjs'
+  ];
   if (blocked.includes(req.path) || req.path.startsWith('/node_modules')) {
     return res.status(404).end();
   }

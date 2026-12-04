@@ -197,7 +197,7 @@ html[dir="rtl"] #sidebar {
     }
 
     #sidebar .sidebar-footer {
-        padding-top: 0.85rem;
+        padding-top: 0.7rem;
     }
 }
 
@@ -382,17 +382,69 @@ html[dir="rtl"] .nav-btn i {
 
 .sidebar-footer {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 0.55rem;
     width: 100%;
     margin-top: auto;
-    padding-top: 0.9rem;
+    padding-top: 0.75rem;
     border-top: 1px solid rgba(218, 165, 32, 0.22);
+}
+
+.sidebar-visits-pill {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 34px;
+    padding: 6px 11px;
+    border-radius: 9px;
+    background-color: rgba(218, 165, 32, 0.08);
+    border: 1px solid rgba(218, 165, 32, 0.34);
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.2;
+}
+
+.sidebar-visits-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 600;
+}
+
+.visits-live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--gold-light);
+    box-shadow: 0 0 8px rgba(247, 208, 96, 0.85);
+    flex-shrink: 0;
+    animation: visitsPulse 2.2s ease-in-out infinite;
+}
+
+.visits-number {
+    color: var(--gold-light);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+}
+
+@keyframes visitsPulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.45;
+        transform: scale(0.82);
+    }
 }
 
 .sidebar-footer button {
     width: 100%;
-    height: 42px;
+    height: 40px;
     border-radius: 10px;
     outline: none;
     border: 1px solid var(--gold-border);
@@ -545,6 +597,32 @@ html[dir="rtl"] #home .home-title {
 html[dir="rtl"] #home .typing-cursor {
     margin-left: 0;
     margin-right: 2px;
+}
+
+.home-visits-pill {
+    margin-top: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.48rem 1rem;
+    border-radius: 999px;
+    background-color: rgba(16, 16, 22, 0.76);
+    border: 1px solid rgba(218, 165, 32, 0.45);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+    color: var(--text-primary);
+    font-size: 0.92rem;
+    line-height: 1.2;
+    animation: fadeInUp 0.4s ease-out 0.18s backwards;
+}
+
+.home-visits-pill i {
+    color: var(--gold-light);
+    font-size: 0.88rem;
+}
+
+.home-visits-pill .visits-label {
+    color: var(--text-secondary);
+    font-weight: 600;
 }
 
 .about-grid {
@@ -1745,6 +1823,12 @@ html[dir="rtl"] #mobile-menu-toggle {
 
     #home .home-subtitle {
         font-size: 1.15rem;
+    }
+
+    .home-visits-pill {
+        font-size: 0.84rem;
+        padding: 0.42rem 0.85rem;
+        margin-top: 0.95rem;
     }
 
     main section {
@@ -2962,6 +3046,11 @@ html[dir="rtl"] .services-hero-eyebrow {
 
     .service-card.is-revealed:hover {
         transform: translateY(-4px) !important;
+    }
+
+    .visits-live-dot,
+    .home-visits-pill {
+        animation: none !important;
     }
 }
 
