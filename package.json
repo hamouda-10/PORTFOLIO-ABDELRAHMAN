@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-abdelrahman",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of ABDELRAHMAN HAMOUDA, a Full-Stack Developer and IT Specialist.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check Scripts/script.js",
+    "lint": "node --check server.js && node --check Scripts/script.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@firebase/eslint-plugin-security-rules": "^0.0.2",
+    "eslint": "^10.16.0"
+  }
+}

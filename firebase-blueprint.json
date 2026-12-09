@@ -1,0 +1,32 @@
+{
+  "entities": {
+    "SiteMetric": {
+      "title": "SiteMetric",
+      "description": "Public aggregate counter storing total website visits starting from 865.",
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": "integer",
+          "description": "Cumulative total visits count (starts at 865 and increments strictly by +1 per visit)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest visit increment."
+        }
+      },
+      "required": [
+        "count",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/site_metrics/{metricId}": {
+      "schema": {
+        "$ref": "#/entities/SiteMetric"
+      },
+      "description": "Stores the single public website visit counter document at /site_metrics/visits."
+    }
+  }
+}

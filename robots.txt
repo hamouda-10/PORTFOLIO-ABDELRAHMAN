@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /
+
+# This repository is a static copy of https://hamouda.app/ kept for the source
+# code only. The live portfolio is https://hamouda.app/ and should be the only
+# copy indexed by search engines.
