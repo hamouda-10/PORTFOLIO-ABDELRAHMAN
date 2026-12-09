@@ -439,7 +439,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- PORTFOLIO PROJECTS DATA (All existing 86 projects preserved intact) ---
     const portfolioData = [
         // Featured Projects
-        { category: 'websites', titleKey: 'p1-title', image: 'images/Websites/metmind.jpg', liveUrl: 'https://project-graduation.ai.studio/', repoUrl: 'https://github.com/hamouda-10/meetmind-atlas' },
         { category: 'websites', titleKey: 'p2-title', image: 'images/Websites/ESTEKRAR-RE.jpg', liveUrl: 'https://hamouda-10.github.io/ESTEKRAR-RE/index.html', repoUrl: 'https://github.com/hamouda-10/ESTEKRAR-RE' },
         { category: 'websites', titleKey: 'p3-title', image: 'images/Websites/ALSHIFAA CLINIC.jpg', liveUrl: 'https://medi-book.ai.studio', repoUrl: 'https://github.com/khaledyasser2005/Doctor-Website' },
         { category: 'websites', titleKey: 'p4-title', image: 'images/Websites/ELMAWADDA.jpg', liveUrl: 'https://elmawadda.ai.studio/', repoUrl: 'https://elmawadda.ai.studio/' },
@@ -556,7 +555,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Shared project titles used cleanly in both languages (proper names stay consistent across EN/AR)
     const projectTitles = {
-        'p1-title': 'MEETMIND AI',
         'p2-title': 'ESTEKRAR-RE',
         'p3-title': 'ALSHIFAA CLINIC',
         'p4-title': 'ELMAWADDA',
@@ -1300,7 +1298,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- PROJECT GROUPING HELPER (Keeps all 86 projects cleanly categorized) ---
     const projectGroupSets = {
         apps: new Set([
-            'p1-title', 'p3-title', 'p4-title', 'p5-title', 'p24-title', 'p25-title',
+            'p3-title', 'p4-title', 'p5-title', 'p24-title', 'p25-title',
             'p27-title', 'p38-title', 'p39-title', 'p40-title', 'p41-title', 'p42-title',
             'p51-title', 'p52-title', 'p53-title', 'p54-title', 'p55-title', 'p56-title',
             'p57-title', 'p58-title', 'p59-title', 'p60-title', 'p61-title', 'p62-title',
