@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 { src: '/assets/aistudio/image_3db50758.png', alt: 'University of Oxford' }
             ],
             thumbnail: 'Certificates/thumbs/OXFORD_BSS.jpg',
-            image: '/assets/aistudio/2_c0241267.jpg'
+            image: 'assets/aistudio/2_c0241267.jpg'
         },
         {
             id: 'cert-depi',
@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: '/assets/aistudio/image_cc11f630.png',
             thumbnail: 'Certificates/thumbs/AITS.jpg',
-            image: '/assets/aistudio/0_016be6dd.jpg'
+            image: 'assets/aistudio/0_016be6dd.jpg'
         },
         {
             id: 'cert-cambridge',
@@ -199,7 +199,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: '/assets/aistudio/image_6e552ee3.png',
             thumbnail: 'Certificates/thumbs/CAMBRIDGE.jpg',
-            image: '/assets/aistudio/1_fbed6934.jpg'
+            image: 'assets/aistudio/1_fbed6934.jpg'
         },
         {
             id: 'cert-vodafone',
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: '',
             logo: '/assets/aistudio/image_13e7b422.png',
             thumbnail: 'Certificates/thumbs/VODAFONE.jpg',
-            image: '/assets/aistudio/___________________________f462b552.jpg'
+            image: 'assets/aistudio/___________________________f462b552.jpg'
         },
         {
             id: 'cert-auc',
@@ -232,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dateKey: 'date-meu',
             logo: 'LOGO/MEU.png',
             thumbnail: 'Certificates/thumbs/MEU.jpg',
-            image: '/assets/aistudio/__________a55d7061.jpg'
+            image: 'assets/aistudio/__________a55d7061.jpg'
         },
 
         // Existing Certificates (Preserved)
@@ -446,19 +446,19 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p6-title', image: 'images/Websites/WHITE HONEY.jpg', liveUrl: 'https://hamouda-10.github.io/WHITE-HONEY/', repoUrl: 'https://github.com/hamouda-10/WHITE-HONEY' },
         { category: 'websites', titleKey: 'p7-title', image: 'images/Websites/Gelato Lab.jpg', liveUrl: 'https://hamouda-10.github.io/Gelato-Lab/', repoUrl: 'https://github.com/hamouda-10/Gelato-Lab' },
         { category: 'websites', titleKey: 'p8-title', image: 'images/Websites/fish-cont.jpg', liveUrl: 'https://hamouda-10.github.io/fish-cont/', repoUrl: 'https://github.com/hamouda-10/Fish-Cont' },
-        { category: 'websites', titleKey: 'p96-title', image: '/assets/aistudio/image_ed9f0d40.png', liveUrl: 'https://hamouda-10.github.io/kalapa/', repoUrl: 'https://github.com/hamouda-10/kalapa' },
+        { category: 'websites', titleKey: 'p96-title', image: 'assets/aistudio/image_ed9f0d40.png', liveUrl: 'https://hamouda-10.github.io/kalapa/', repoUrl: 'https://github.com/hamouda-10/kalapa' },
         { category: 'websites', titleKey: 'p9-title', image: 'images/Websites/cordex-scroll.jpg', liveUrl: 'https://hamouda-10.github.io/cordex-scroll/', repoUrl: 'https://github.com/hamouda-10/Cordex-Scroll' },
         { category: 'websites', titleKey: 'p85-title', image: 'images/Websites/haldenn.jpg', liveUrl: 'https://hamouda-10.github.io/haldenn/', repoUrl: 'https://github.com/hamouda-10/haldenn' },
         { category: 'websites', titleKey: 'p86-title', image: 'images/Websites/fable-five.jpg', liveUrl: 'https://hamouda-10.github.io/fable-five/', repoUrl: 'https://github.com/hamouda-10/fable-five' },
-        { category: 'websites', titleKey: 'p90-title', image: '/assets/aistudio/image_38d17970.png', liveUrl: 'https://hamouda-10.github.io/glassess/', repoUrl: 'https://github.com/hamouda-10/glassess' },
-        { category: 'websites', titleKey: 'p91-title', image: '/assets/aistudio/image_8def3df0.png', liveUrl: 'https://hamouda-10.github.io/bun-cake/', repoUrl: 'https://github.com/hamouda-10/bun-cake' },
-        { category: 'websites', titleKey: 'p89-title', image: '/assets/aistudio/image_fc6678df.png', liveUrl: 'https://hamouda-10.github.io/library-cd/', repoUrl: 'https://github.com/hamouda-10/library-cd' },
-        { category: 'websites', titleKey: 'p87-title', image: '/assets/aistudio/image_6beacf90.png', liveUrl: 'https://hamouda-10.github.io/hot-solar/', repoUrl: 'https://github.com/hamouda-10/hot-solar' },
-        { category: 'websites', titleKey: 'p95-title', image: '/assets/aistudio/image_76f814a0.png', liveUrl: 'https://hamouda-10.github.io/sapheira/', repoUrl: 'https://github.com/hamouda-10/sapheira' },
-        { category: 'websites', titleKey: 'p88-title', image: '/assets/aistudio/image_c3793432.png', liveUrl: 'https://hamouda-10.github.io/pearl-teaa/', repoUrl: 'https://github.com/hamouda-10/pearl-teaa' },
-        { category: 'websites', titleKey: 'p101-title', image: '/assets/aistudio/image_01e9064d.png', liveUrl: 'https://hamouda-10.github.io/como-matcha/', repoUrl: 'https://github.com/hamouda-10/como-matcha' },
+        { category: 'websites', titleKey: 'p90-title', image: 'assets/aistudio/image_38d17970.png', liveUrl: 'https://hamouda-10.github.io/glassess/', repoUrl: 'https://github.com/hamouda-10/glassess' },
+        { category: 'websites', titleKey: 'p91-title', image: 'assets/aistudio/image_8def3df0.png', liveUrl: 'https://hamouda-10.github.io/bun-cake/', repoUrl: 'https://github.com/hamouda-10/bun-cake' },
+        { category: 'websites', titleKey: 'p89-title', image: 'assets/aistudio/image_fc6678df.png', liveUrl: 'https://hamouda-10.github.io/library-cd/', repoUrl: 'https://github.com/hamouda-10/library-cd' },
+        { category: 'websites', titleKey: 'p87-title', image: 'assets/aistudio/image_6beacf90.png', liveUrl: 'https://hamouda-10.github.io/hot-solar/', repoUrl: 'https://github.com/hamouda-10/hot-solar' },
+        { category: 'websites', titleKey: 'p95-title', image: 'assets/aistudio/image_76f814a0.png', liveUrl: 'https://hamouda-10.github.io/sapheira/', repoUrl: 'https://github.com/hamouda-10/sapheira' },
+        { category: 'websites', titleKey: 'p88-title', image: 'assets/aistudio/image_c3793432.png', liveUrl: 'https://hamouda-10.github.io/pearl-teaa/', repoUrl: 'https://github.com/hamouda-10/pearl-teaa' },
+        { category: 'websites', titleKey: 'p101-title', image: 'assets/aistudio/image_01e9064d.png', liveUrl: 'https://hamouda-10.github.io/como-matcha/', repoUrl: 'https://github.com/hamouda-10/como-matcha' },
         { category: 'websites', titleKey: 'p10-title', image: 'images/Websites/bokhor.jpg', liveUrl: 'https://hamouda-10.github.io/bokhor/', repoUrl: 'https://github.com/hamouda-10/bokhor' },
-        { category: 'websites', titleKey: 'p93-title', image: '/assets/aistudio/image_016ab65b.png', liveUrl: 'https://abdelrahman-gaming-store.ai.studio', repoUrl: 'https://github.com/hamouda-10/ABDELRAHMAN-GAMING-STORE' },
+        { category: 'websites', titleKey: 'p93-title', image: 'assets/aistudio/image_016ab65b.png', liveUrl: 'https://abdelrahman-gaming-store.ai.studio', repoUrl: 'https://github.com/hamouda-10/ABDELRAHMAN-GAMING-STORE' },
         { category: 'websites', titleKey: 'p11-title', image: 'images/Websites/Frostgate Russia.jpg', liveUrl: 'https://hamouda-10.github.io/Frostgate-Russia/', repoUrl: 'https://github.com/hamouda-10/Frostgate-Russia' },
         { category: 'websites', titleKey: 'p12-title', image: 'images/Websites/noche-viva.jpg', liveUrl: 'https://hamouda-10.github.io/noche-viva/', repoUrl: 'https://github.com/hamouda-10/noche-viva' },
         { category: 'websites', titleKey: 'p80-title', image: 'images/Websites/aeris-sky.jpg', liveUrl: 'https://hamouda-10.github.io/aeris-sky/', repoUrl: 'https://github.com/hamouda-10/aeris-sky' },
@@ -471,14 +471,14 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p16-title', image: 'images/Websites/broova.jpg', liveUrl: 'https://hamouda-10.github.io/broova/', repoUrl: 'https://github.com/hamouda-10/broova' },
         { category: 'websites', titleKey: 'p79-title', image: 'images/Websites/hala-lab.jpg', liveUrl: 'https://hamouda-10.github.io/hala-lab/', repoUrl: 'https://github.com/hamouda-10/hala-lab' },
         { category: 'websites', titleKey: 'p83-title', image: 'images/Websites/litho-build.jpg', liveUrl: 'https://hamouda-10.github.io/litho-build/', repoUrl: 'https://github.com/hamouda-10/litho-build' },
-        { category: 'websites', titleKey: 'p99-title', image: '/assets/aistudio/image_499e1f18.png', liveUrl: 'https://hamouda-10.github.io/virtualfitt/', repoUrl: 'https://github.com/hamouda-10/virtualfitt' },
+        { category: 'websites', titleKey: 'p99-title', image: 'assets/aistudio/image_499e1f18.png', liveUrl: 'https://hamouda-10.github.io/virtualfitt/', repoUrl: 'https://github.com/hamouda-10/virtualfitt' },
         { category: 'websites', titleKey: 'p17-title', image: 'images/Websites/BLENDY.jpg', liveUrl: 'https://hamouda-10.github.io/BLENDY/', repoUrl: 'https://github.com/hamouda-10/BLENDY' },
-        { category: 'websites', titleKey: 'p92-title', image: '/assets/aistudio/image_fee9f152.png', liveUrl: 'https://hamouda-10.github.io/solvane-science/', repoUrl: 'https://github.com/hamouda-10/solvane-science' },
-        { category: 'websites', titleKey: 'p94-title', image: '/assets/aistudio/image_7873e81f.png', liveUrl: 'https://hamouda-10.github.io/cups-juice/', repoUrl: 'https://github.com/hamouda-10/cups-juice' },
+        { category: 'websites', titleKey: 'p92-title', image: 'assets/aistudio/image_fee9f152.png', liveUrl: 'https://hamouda-10.github.io/solvane-science/', repoUrl: 'https://github.com/hamouda-10/solvane-science' },
+        { category: 'websites', titleKey: 'p94-title', image: 'assets/aistudio/image_7873e81f.png', liveUrl: 'https://hamouda-10.github.io/cups-juice/', repoUrl: 'https://github.com/hamouda-10/cups-juice' },
         { category: 'websites', titleKey: 'p18-title', image: 'images/Websites/harborlux.jpg', liveUrl: 'https://hamouda-10.github.io/harborlux/', repoUrl: 'https://github.com/hamouda-10/harborlux' },
         { category: 'websites', titleKey: 'p19-title', image: 'images/Websites/Krung Travel.jpg', liveUrl: 'https://hamouda-10.github.io/krung-travel/', repoUrl: 'https://github.com/hamouda-10/krung-travel' },
         { category: 'websites', titleKey: 'p20-title', image: 'images/Websites/ride-out.jpg', liveUrl: 'https://hamouda-10.github.io/ride-out/', repoUrl: 'https://github.com/hamouda-10/ride-out' },
-        { category: 'websites', titleKey: 'p97-title', image: '/assets/aistudio/image_1632c28e.png', liveUrl: 'https://hamouda-10.github.io/fyelom/', repoUrl: 'https://github.com/hamouda-10/fyelom' },
+        { category: 'websites', titleKey: 'p97-title', image: 'assets/aistudio/image_1632c28e.png', liveUrl: 'https://hamouda-10.github.io/fyelom/', repoUrl: 'https://github.com/hamouda-10/fyelom' },
         { category: 'websites', titleKey: 'p21-title', image: 'images/Websites/sun-roof.jpg', liveUrl: 'https://hamouda-10.github.io/sun-roof/', repoUrl: 'https://github.com/hamouda-10/sun-roof' },
         { category: 'websites', titleKey: 'p22-title', image: 'images/Websites/Saltwake.jpg', liveUrl: 'https://saltwake.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
         { category: 'websites', titleKey: 'p23-title', image: 'images/Websites/AIRPLANE.jpg', liveUrl: 'https://AIRPLANE.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
@@ -486,11 +486,11 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p25-title', image: 'images/Websites/the-weather.jpg', liveUrl: 'https://hamouda-10.github.io/the-weather/', repoUrl: 'https://github.com/hamouda-10/the-weather' },
         { category: 'websites', titleKey: 'p26-title', image: 'images/Websites/hiven-honey.jpg', liveUrl: 'https://hamouda-10.github.io/hiven-honey/', repoUrl: 'https://github.com/hamouda-10/hiven-honey' },
         { category: 'websites', titleKey: 'p27-title', image: 'images/Websites/CAMERA PRO.jpg', liveUrl: 'https://hamouda-10.github.io/CAMERA-PRO/', repoUrl: 'https://github.com/hamouda-10/CAMERA-PRO' },
-        { category: 'websites', titleKey: 'p100-title', image: '/assets/aistudio/image_d2dd8162.png', liveUrl: 'https://hamouda-10.github.io/gamr-fatil/', repoUrl: 'https://github.com/hamouda-10/gamr-fatil' },
+        { category: 'websites', titleKey: 'p100-title', image: 'assets/aistudio/image_d2dd8162.png', liveUrl: 'https://hamouda-10.github.io/gamr-fatil/', repoUrl: 'https://github.com/hamouda-10/gamr-fatil' },
         { category: 'websites', titleKey: 'p28-title', image: 'images/Websites/ANIMALS ZOO.jpg', liveUrl: 'https://hamouda-10.github.io/ANIMALS-ZOO/', repoUrl: 'https://github.com/hamouda-10/ANIMALS-ZOO' },
         { category: 'websites', titleKey: 'p29-title', image: 'images/Websites/MONS.jpg', liveUrl: 'https://hamouda-10.github.io/MONS/', repoUrl: 'https://github.com/hamouda-10/MONS' },
         { category: 'websites', titleKey: 'p30-title', image: 'images/Websites/KYNE-AERO.jpg', liveUrl: 'https://hamouda-10.github.io/KYNE-AERO/', repoUrl: 'https://github.com/hamouda-10/KYNE-AERO' },
-        { category: 'websites', titleKey: 'p98-title', image: '/assets/aistudio/image_51540ca3.png', liveUrl: 'https://hamouda-10.github.io/phosphor-compiling/', repoUrl: 'https://github.com/hamouda-10/phosphor-compiling' },
+        { category: 'websites', titleKey: 'p98-title', image: 'assets/aistudio/image_51540ca3.png', liveUrl: 'https://hamouda-10.github.io/phosphor-compiling/', repoUrl: 'https://github.com/hamouda-10/phosphor-compiling' },
         { category: 'websites', titleKey: 'p31-title', image: 'images/Websites/VANTE.jpg', liveUrl: 'https://hamouda-10.github.io/AIRPLANE/', repoUrl: 'https://github.com/hamouda-10/AIRPLANE' },
         { category: 'websites', titleKey: 'p32-title', image: 'images/Websites/Kolibrie.jpg', liveUrl: 'https://hamouda-10.github.io/Kolibrie-/', repoUrl: 'https://github.com/hamouda-10/Kolibrie-' },
         { category: 'websites', titleKey: 'p33-title', image: 'images/Websites/VEYRA.jpg', liveUrl: 'https://hamouda-10.github.io/VEYRA/', repoUrl: 'https://github.com/hamouda-10/VEYRA' },
