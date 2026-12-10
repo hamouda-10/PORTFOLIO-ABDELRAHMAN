@@ -439,7 +439,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- PORTFOLIO PROJECTS DATA (All existing 86 projects preserved intact) ---
     const portfolioData = [
         // Featured Projects
-        { category: 'websites', titleKey: 'p1-title', image: 'images/Websites/metmind.jpg', liveUrl: 'https://project-graduation.ai.studio/', repoUrl: 'https://github.com/hamouda-10/meetmind-atlas' },
+        { category: 'websites', titleKey: 'p1-title', image: 'images/Websites/4-meetmind-card.jpg', liveUrl: 'https://meetmind.info', repoUrl: 'https://github.com/hamouda-10/meetmind-atlas' },
         { category: 'websites', titleKey: 'p2-title', image: 'images/Websites/ESTEKRAR-RE.jpg', liveUrl: 'https://hamouda-10.github.io/ESTEKRAR-RE/index.html', repoUrl: 'https://github.com/hamouda-10/ESTEKRAR-RE' },
         { category: 'websites', titleKey: 'p3-title', image: 'images/Websites/ALSHIFAA CLINIC.jpg', liveUrl: 'https://medi-book.ai.studio', repoUrl: 'https://github.com/khaledyasser2005/Doctor-Website' },
         { category: 'websites', titleKey: 'p4-title', image: 'images/Websites/ELMAWADDA.jpg', liveUrl: 'https://elmawadda.ai.studio/', repoUrl: 'https://elmawadda.ai.studio/' },
@@ -508,6 +508,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p33-title', image: 'images/Websites/VEYRA.jpg', liveUrl: 'https://veyraaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/VEYRA' },
         { category: 'websites', titleKey: 'p103-title', image: '/assets/aistudio/image_b8cede1a.png', liveUrl: 'https://fanta-r.ai.studio', repoUrl: 'https://github.com/hamouda-10/fanta-r' },
         { category: 'websites', titleKey: 'p34-title', image: 'images/Websites/Aegis Augment.jpg', liveUrl: 'https://aegis-augment.ai.studio', repoUrl: 'https://github.com/hamouda-10/Aegis-Augment-' },
+        { category: 'websites', titleKey: 'p114-title', image: 'https://figgo-street.pages.dev/card/figgo-400x250.jpg', liveUrl: 'https://figgo-street.pages.dev' },
         { category: 'websites', titleKey: 'p35-title', image: 'images/Websites/STRIDE 3D.jpg', liveUrl: 'https://stride-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/STRIDE-3D' },
         { category: 'websites', titleKey: 'p36-title', image: 'images/Websites/JAC 3D.jpg', liveUrl: 'https://jack-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/JAC-3D' },
         { category: 'websites', titleKey: 'p37-title', image: 'images/Websites/THE SEA.jpg', liveUrl: 'https://el-mokna.ai.studio/', repoUrl: 'https://github.com/hamouda-10/THE-SEA' },
@@ -568,7 +569,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Shared project titles used cleanly in both languages (proper names stay consistent across EN/AR)
     const projectTitles = {
-        'p1-title': 'MEETMIND AI',
+        'p1-title': 'MEET MIND',
         'p2-title': 'ESTEKRAR-RE',
         'p3-title': 'ALSHIFAA CLINIC',
         'p4-title': 'ELMAWADDA',
@@ -679,7 +680,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'p110-title': 'berry-bell',
         'p111-title': 'lum-jasmine',
         'p112-title': 'chaverse',
-        'p113-title': 'REDLINE WORKS'
+        'p113-title': 'REDLINE WORKS',
+        'p114-title': 'FIGGO'
     };
 
     // --- TRANSLATIONS (EN & AR) ---
@@ -1336,7 +1338,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'p34-title', 'p35-title', 'p36-title', 'p37-title', 'p66-title', 'p67-title',
             'p68-title', 'p69-title', 'p70-title', 'p71-title', 'p72-title', 'p80-title',
             'p82-title', 'p85-title', 'p86-title', 'p87-title', 'p88-title', 'p89-title',
-            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title'
+            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title', 'p114-title'
         ]),
         ui: new Set([
             'p47-title', 'p50-title', 'p73-title', 'p74-title', 'p75-title', 'p76-title',
