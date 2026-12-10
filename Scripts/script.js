@@ -1657,9 +1657,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>`;
             }
 
-            const loadingAttr = index < 12 ? 'eager' : 'lazy';
+            const loadingAttr = index < 16 ? 'eager' : 'lazy';
+            const priorityAttr = index < 8 ? ' fetchpriority="high"' : '';
             portfolioItem.innerHTML = `
-                <img src="${item.image}" alt="${title}" loading="${loadingAttr}" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/400x250/111113/DAA520?text=Image+Not+Found';">
+                <img src="${item.image}" alt="${title}" loading="${loadingAttr}"${priorityAttr} decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/400x250/111113/DAA520?text=Image+Not+Found';">
                 <div class="portfolio-overlay">
                     ${linksHtml}
                 </div>`;
