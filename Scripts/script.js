@@ -442,7 +442,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p1-title', image: 'images/Websites/metmind.jpg', liveUrl: 'https://project-graduation.ai.studio/', repoUrl: 'https://github.com/hamouda-10/meetmind-atlas' },
         { category: 'websites', titleKey: 'p2-title', image: 'images/Websites/ESTEKRAR-RE.jpg', liveUrl: 'https://hamouda-10.github.io/ESTEKRAR-RE/index.html', repoUrl: 'https://github.com/hamouda-10/ESTEKRAR-RE' },
         { category: 'websites', titleKey: 'p3-title', image: 'images/Websites/ALSHIFAA CLINIC.jpg', liveUrl: 'https://medi-book.ai.studio', repoUrl: 'https://github.com/khaledyasser2005/Doctor-Website' },
-        { category: 'websites', titleKey: 'p4-title', image: 'images/Websites/ELMAWADDA.jpg', liveUrl: 'https://elmawadda.ai.studio/', repoUrl: 'https://elmawadda.ai.studio/' },
+        { category: 'websites', titleKey: 'p4-title', image: 'images/Websites/ELMAWADDA.jpg', liveUrl: 'https://elmawadda.ai.studio/', repoUrl: '' },
         { category: 'websites', titleKey: 'p5-title', image: 'images/Websites/KETABY.jpg', liveUrl: 'https://ketaby.ai.studio/', repoUrl: 'https://github.com/hamouda-10/KETABY' },
         { category: 'websites', titleKey: 'p6-title', image: 'images/Websites/WHITE HONEY.jpg', liveUrl: 'https://white-honey.ai.studio', repoUrl: 'https://github.com/hamouda-10/WHITE-HONEY' },
         { category: 'websites', titleKey: 'p7-title', image: 'images/Websites/Gelato Lab.jpg', liveUrl: 'https://gelato-lab.ai.studio', repoUrl: 'https://github.com/hamouda-10/Gelato-Lab' },
@@ -482,7 +482,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p97-title', image: '/assets/aistudio/image_1632c28e.png', liveUrl: 'https://fyelom.ai.studio/', repoUrl: 'https://github.com/hamouda-10/fyelom' },
         { category: 'websites', titleKey: 'p21-title', image: 'images/Websites/sun-roof.jpg', liveUrl: 'https://sun-roof.ai.studio', repoUrl: 'https://github.com/hamouda-10/sun-roof' },
         { category: 'websites', titleKey: 'p22-title', image: 'images/Websites/Saltwake.jpg', liveUrl: 'https://saltwake.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
-        { category: 'websites', titleKey: 'p23-title', image: 'images/Websites/AIRPLANE.jpg', liveUrl: 'https://AIRPLANE.ai.studio', repoUrl: 'https://github.com/hamouda-10/saltwake' },
+        { category: 'websites', titleKey: 'p23-title', image: 'images/Websites/AIRPLANE.jpg', liveUrl: 'https://AIRPLANE.ai.studio', repoUrl: 'https://github.com/hamouda-10/AIRPLANE' },
         { category: 'websites', titleKey: 'p24-title', image: 'images/Websites/POKE PAL.jpg', liveUrl: 'https://poke-pal.ai.studio/', repoUrl: 'https://github.com/hamouda-10/POKE-PAL' },
         { category: 'websites', titleKey: 'p25-title', image: 'images/Websites/the-weather.jpg', liveUrl: 'https://the-weather.ai.studio', repoUrl: 'https://github.com/hamouda-10/the-weather' },
         { category: 'websites', titleKey: 'p26-title', image: 'images/Websites/hiven-honey.jpg', liveUrl: 'https://hiven-honey.ai.studio', repoUrl: 'https://github.com/hamouda-10/hiven-honey' },
@@ -524,8 +524,8 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p56-title', image: 'images/Websites/what-should-i-say.jpg', liveUrl: 'https://what-should-i-say.ai.studio/', repoUrl: 'https://github.com/hamouda-10/what-should-i-say' },
 
         // New Projects
-        { category: 'websites', titleKey: 'p57-title', image: 'images/Websites/AMANAK.jpg', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/AMANAK' },
-        { category: 'websites', titleKey: 'p58-title', image: 'images/Websites/MY LIBRARY.jpg', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/My-Library' },
+        { category: 'websites', titleKey: 'p57-title', image: 'images/Websites/AMANAK.jpg', liveUrl: 'https://hamouda-10.github.io/AMANAK/', repoUrl: 'https://github.com/hamouda-10/AMANAK' },
+        { category: 'websites', titleKey: 'p58-title', image: 'images/Websites/MY LIBRARY.jpg', liveUrl: 'https://hamouda-10.github.io/My-Library/', repoUrl: 'https://github.com/hamouda-10/My-Library' },
         { category: 'websites', titleKey: 'p59-title', image: 'images/Websites/TIME PRAYER.jpg', liveUrl: 'https://hamouda-10.github.io/TIME-OF-PRAYER/', repoUrl: 'https://github.com/hamouda-10/TIME-OF-PRAYER' },
         { category: 'websites', titleKey: 'p60-title', image: 'images/Websites/ANALYSIS.jpg', liveUrl: 'https://hamouda-10.github.io/ANALYSIS/', repoUrl: 'https://github.com/hamouda-10/ANALYSIS' },
         { category: 'websites', titleKey: 'p61-title', image: 'images/Websites/GUESS FOOD.jpg', liveUrl: 'https://hamouda-10.github.io/GUESS-FOOD/', repoUrl: 'https://github.com/hamouda-10/GUESS-FOOD' },
@@ -544,7 +544,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p72-title', image: 'images/Websites/SOCIAL BUTTONS.jpg', liveUrl: 'https://hamouda-10.github.io/SOCIAL-ICON-BUTTONS/', repoUrl: 'https://github.com/hamouda-10/SOCIAL-ICON-BUTTONS' },
 
         // Login Designs
-        { category: 'websites', titleKey: 'p73-title', image: 'images/Websites/COLOR LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/BLUR-LOGIN/', repoUrl: 'https://github.com/hamouda-10/BLUR-LOGIN/settings/pages' },
+        { category: 'websites', titleKey: 'p73-title', image: 'images/Websites/COLOR LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/BLUR-LOGIN/', repoUrl: 'https://github.com/hamouda-10/BLUR-LOGIN' },
         { category: 'websites', titleKey: 'p74-title', image: 'images/Websites/RED LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/RED-LOGIN/', repoUrl: 'https://github.com/hamouda-10/RED-LOGIN' },
         { category: 'websites', titleKey: 'p75-title', image: 'images/Websites/BLACK LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/BLACK-LOGIN/', repoUrl: 'https://github.com/hamouda-10/BLACK-LOGIN' },
         { category: 'websites', titleKey: 'p76-title', image: 'images/Websites/MAN LOGIN.jpg', liveUrl: 'https://hamouda-10.github.io/MAN-LOGIN/', repoUrl: 'https://github.com/hamouda-10/MAN-LOGIN' },
