@@ -508,7 +508,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p33-title', image: 'images/Websites/VEYRA.jpg', liveUrl: 'https://veyraaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/VEYRA' },
         { category: 'websites', titleKey: 'p103-title', image: '/assets/aistudio/image_b8cede1a.png', liveUrl: 'https://fanta-r.ai.studio', repoUrl: 'https://github.com/hamouda-10/fanta-r' },
         { category: 'websites', titleKey: 'p34-title', image: 'images/Websites/Aegis Augment.jpg', liveUrl: 'https://aegis-augment.ai.studio', repoUrl: 'https://github.com/hamouda-10/Aegis-Augment-' },
-        { category: 'websites', titleKey: 'p114-title', image: 'https://figgo-street.pages.dev/card/figgo-400x250.jpg', liveUrl: 'https://figgo-street.pages.dev' },
+        { category: 'websites', titleKey: 'p114-title', image: 'https://figgo-street.pages.dev/card/figgo-400x250.jpg', liveUrl: 'https://figgo-street.pages.dev', repoUrl: 'https://github.com/hamouda-10/FIGGO' },
         { category: 'websites', titleKey: 'p35-title', image: 'images/Websites/STRIDE 3D.jpg', liveUrl: 'https://stride-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/STRIDE-3D' },
         { category: 'websites', titleKey: 'p36-title', image: 'images/Websites/JAC 3D.jpg', liveUrl: 'https://jack-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/JAC-3D' },
         { category: 'websites', titleKey: 'p37-title', image: 'images/Websites/THE SEA.jpg', liveUrl: 'https://el-mokna.ai.studio/', repoUrl: 'https://github.com/hamouda-10/THE-SEA' },
