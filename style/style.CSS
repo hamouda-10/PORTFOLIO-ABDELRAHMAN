@@ -3066,6 +3066,16 @@ html[dir="rtl"] .services-hero-eyebrow {
     text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
 }
 
+#home .home-domain {
+    font-family: Poppins, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    color: var(--text-secondary);
+    margin: 0.45rem 0 0;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+}
+
 @media (max-width: 768px) {
     #home .home-welcome {
         font-size: 1.05rem;
