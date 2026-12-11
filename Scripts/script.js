@@ -439,7 +439,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- PORTFOLIO PROJECTS DATA (All existing 86 projects preserved intact) ---
     const portfolioData = [
         // Featured Projects
-        { category: 'websites', titleKey: 'p1-title', image: 'images/Websites/4-meetmind-card.jpg', liveUrl: 'https://meetmind.info', repoUrl: 'https://github.com/hamouda-10/meetmind-atlas' },
+        { category: 'websites', titleKey: 'p1-title', image: '/assets/aistudio/image_600959b4.png', liveUrl: 'https://meetmind.info/', repoUrl: 'https://github.com/hamouda-10/meetmind-ai' },
         { category: 'websites', titleKey: 'p2-title', image: 'images/Websites/ESTEKRAR-RE.jpg', liveUrl: 'https://hamouda-10.github.io/ESTEKRAR-RE/index.html', repoUrl: 'https://github.com/hamouda-10/ESTEKRAR-RE' },
         { category: 'websites', titleKey: 'p3-title', image: 'images/Websites/ALSHIFAA CLINIC.jpg', liveUrl: 'https://medi-book.ai.studio', repoUrl: 'https://github.com/khaledyasser2005/Doctor-Website' },
         { category: 'websites', titleKey: 'p4-title', image: 'images/Websites/ELMAWADDA.jpg', liveUrl: 'https://elmawadda.ai.studio/', repoUrl: 'https://elmawadda.ai.studio/' },
@@ -477,11 +477,13 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p14-title', image: 'images/Websites/dresses.jpg', liveUrl: 'https://dresses.ai.studio', repoUrl: 'https://github.com/hamouda-10/dresses' },
         { category: 'websites', titleKey: 'p15-title', image: 'images/Websites/nazaar.jpg', liveUrl: 'https://nazaar.ai.studio', repoUrl: 'https://github.com/hamouda-10/nazaar' },
         { category: 'websites', titleKey: 'p16-title', image: 'images/Websites/broova.jpg', liveUrl: 'https://broova.ai.studio', repoUrl: 'https://github.com/hamouda-10/broova' },
+        { category: 'websites', titleKey: 'p116-title', image: '/assets/aistudio/image_a2675012.png', liveUrl: 'https://meet-machine.ai.studio', repoUrl: 'https://github.com/hamouda-10/meet-machine' },
         { category: 'websites', titleKey: 'p79-title', image: 'images/Websites/hala-lab.jpg', liveUrl: 'https://hala-lab.ai.studio', repoUrl: 'https://github.com/hamouda-10/hala-lab' },
         { category: 'websites', titleKey: 'p83-title', image: 'images/Websites/litho-build.jpg', liveUrl: 'https://litho-build.ai.studio', repoUrl: 'https://github.com/hamouda-10/litho-build' },
         { category: 'websites', titleKey: 'p99-title', image: '/assets/aistudio/image_499e1f18.png', liveUrl: 'https://virtualfitt.ai.studio', repoUrl: 'https://github.com/hamouda-10/virtualfitt' },
         { category: 'websites', titleKey: 'p17-title', image: 'images/Websites/BLENDY.jpg', liveUrl: 'https://blendy.ai.studio', repoUrl: 'https://github.com/hamouda-10/BLENDY' },
         { category: 'websites', titleKey: 'p109-title', image: '/assets/aistudio/image_e5c819f2.png', liveUrl: 'https://coca-cola.ai.studio', repoUrl: 'https://github.com/hamouda-10/coca-cola' },
+        { category: 'websites', titleKey: 'p115-title', image: '/assets/aistudio/image_b2c8f436.png', liveUrl: 'https://dar-dromella.ai.studio', repoUrl: 'https://github.com/hamouda-10/dar-dromella' },
         { category: 'websites', titleKey: 'p92-title', image: '/assets/aistudio/image_fee9f152.png', liveUrl: 'https://solvane-science.ai.studio', repoUrl: 'https://github.com/hamouda-10/solvane-science' },
         { category: 'websites', titleKey: 'p94-title', image: '/assets/aistudio/image_7873e81f.png', liveUrl: 'https://cups-juice.ai.studio', repoUrl: 'https://github.com/hamouda-10/cups-juice' },
         { category: 'websites', titleKey: 'p18-title', image: 'images/Websites/harborlux.jpg', liveUrl: 'https://harborlux.ai.studio', repoUrl: 'https://github.com/hamouda-10/harborlux' },
@@ -504,17 +506,17 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p98-title', image: '/assets/aistudio/image_51540ca3.png', liveUrl: 'https://phosphor-compiling.ai.studio', repoUrl: 'https://github.com/hamouda-10/phosphor-compiling' },
         { category: 'websites', titleKey: 'p31-title', image: 'images/Websites/VANTE.jpg', liveUrl: 'https://airplane-0.ai.studio', repoUrl: 'https://github.com/hamouda-10/AIRPLANE' },
         { category: 'websites', titleKey: 'p32-title', image: 'images/Websites/Kolibrie.jpg', liveUrl: 'https://kolibrie.ai.studio', repoUrl: 'https://github.com/hamouda-10/Kolibrie-' },
+        { category: 'websites', titleKey: 'p114-title', image: 'images/Websites/figgo-card.jpg', liveUrl: 'https://figgo-street.pages.dev/', repoUrl: 'https://github.com/hamouda-10/FIGGO' },
         { category: 'websites', titleKey: 'p113-title', image: 'images/Websites/REDLINE WORKS.jpg', liveUrl: 'https://redline-works.pages.dev', repoUrl: 'https://github.com/hamouda-10/redline-works' },
         { category: 'websites', titleKey: 'p33-title', image: 'images/Websites/VEYRA.jpg', liveUrl: 'https://veyraaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/VEYRA' },
         { category: 'websites', titleKey: 'p103-title', image: '/assets/aistudio/image_b8cede1a.png', liveUrl: 'https://fanta-r.ai.studio', repoUrl: 'https://github.com/hamouda-10/fanta-r' },
         { category: 'websites', titleKey: 'p34-title', image: 'images/Websites/Aegis Augment.jpg', liveUrl: 'https://aegis-augment.ai.studio', repoUrl: 'https://github.com/hamouda-10/Aegis-Augment-' },
-        { category: 'websites', titleKey: 'p114-title', image: 'images/Websites/figgo-card.jpg', liveUrl: 'https://figgo-street.pages.dev', repoUrl: 'https://github.com/hamouda-10/FIGGO' },
         { category: 'websites', titleKey: 'p35-title', image: 'images/Websites/STRIDE 3D.jpg', liveUrl: 'https://stride-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/STRIDE-3D' },
         { category: 'websites', titleKey: 'p36-title', image: 'images/Websites/JAC 3D.jpg', liveUrl: 'https://jack-3d.ai.studio', repoUrl: 'https://github.com/hamouda-10/JAC-3D' },
         { category: 'websites', titleKey: 'p37-title', image: 'images/Websites/THE SEA.jpg', liveUrl: 'https://el-mokna.ai.studio/', repoUrl: 'https://github.com/hamouda-10/THE-SEA' },
         { category: 'websites', titleKey: 'p38-title', image: 'images/Websites/CAMERA.jpg', liveUrl: 'https://hamouda-10.github.io/camera/', repoUrl: 'https://github.com/hamouda-10/camera' },
         { category: 'websites', titleKey: 'p39-title', image: 'images/Websites/PEXELZO.jpg', liveUrl: 'https://pixelzo.ai.studio/', repoUrl: 'https://github.com/hamouda-10/PEXELZO' },
-        { category: 'websites', titleKey: 'p40-title', image: 'images/Websites/CV.jpg', liveUrl: 'https://hamouda-10.github.io/CV-CHECKER/', repoUrl: 'https://github.com/hamouda-10/CV-CHECKER' },
+        { category: 'websites', titleKey: 'p40-title', image: 'https://cv-analyzer-aag.pages.dev/card.png', liveUrl: 'https://cv-analyzer-aag.pages.dev/', repoUrl: 'https://github.com/hamouda-10/CV-CHECKER' },
         { category: 'websites', titleKey: 'p41-title', image: 'images/Websites/GYMFLOW.jpg', liveUrl: 'https://pulse-gym.pages.dev', repoUrl: 'https://github.com/hamouda-10/GymFlow-Pro' },
         { category: 'websites', titleKey: 'p42-title', image: 'images/Websites/VIRAL CONTENT.jpg', liveUrl: 'https://hamouda-10.github.io/Estate-Lens/', repoUrl: 'https://github.com/hamouda-10/Estate-Lens' },
         { category: 'websites', titleKey: 'p43-title', image: 'images/Websites/Fruit.jpg', liveUrl: 'https://hamouda-10.github.io/TRANING-PROJECT/', repoUrl: 'https://github.com/hamouda-10/TRANING-PROJECT' },
@@ -537,8 +539,8 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p56-title', image: 'images/Websites/what-should-i-say.jpg', liveUrl: 'https://what-should-i-say.ai.studio/', repoUrl: 'https://github.com/hamouda-10/what-should-i-say' },
 
         // New Projects
-        { category: 'websites', titleKey: 'p57-title', image: 'images/Websites/AMANAK.jpg', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/AMANAK' },
-        { category: 'websites', titleKey: 'p58-title', image: 'images/Websites/MY LIBRARY.jpg', liveUrl: 'https://my-library0.ai.studio/', repoUrl: 'https://github.com/hamouda-10/My-Library' },
+        { category: 'websites', titleKey: 'p57-title', image: 'images/Websites/AMANAK.jpg', liveUrl: 'https://securecheck.pages.dev/', repoUrl: 'https://github.com/hamouda-10/AMANAK' },
+        { category: 'websites', titleKey: 'p58-title', image: 'images/Websites/MY LIBRARY.jpg', liveUrl: 'https://my-library-bta.pages.dev/', repoUrl: 'https://github.com/hamouda-10/My-Library' },
         { category: 'websites', titleKey: 'p59-title', image: 'images/Websites/TIME PRAYER.jpg', liveUrl: 'https://hamouda-10.github.io/TIME-OF-PRAYER/', repoUrl: 'https://github.com/hamouda-10/TIME-OF-PRAYER' },
         { category: 'websites', titleKey: 'p60-title', image: 'images/Websites/ANALYSIS.jpg', liveUrl: 'https://hamouda-10.github.io/ANALYSIS/', repoUrl: 'https://github.com/hamouda-10/ANALYSIS' },
         { category: 'websites', titleKey: 'p61-title', image: 'images/Websites/GUESS FOOD.jpg', liveUrl: 'https://hamouda-10.github.io/GUESS-FOOD/', repoUrl: 'https://github.com/hamouda-10/GUESS-FOOD' },
@@ -569,7 +571,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Shared project titles used cleanly in both languages (proper names stay consistent across EN/AR)
     const projectTitles = {
-        'p1-title': 'MEET MIND',
+        'p1-title': 'MEETMIND AI',
         'p2-title': 'ESTEKRAR-RE',
         'p3-title': 'ALSHIFAA CLINIC',
         'p4-title': 'ELMAWADDA',
@@ -681,7 +683,9 @@ document.addEventListener('DOMContentLoaded', () => {
         'p111-title': 'lum-jasmine',
         'p112-title': 'chaverse',
         'p113-title': 'REDLINE WORKS',
-        'p114-title': 'FIGGO'
+        'p114-title': 'FIGGO',
+        'p115-title': 'dar-dromella',
+        'p116-title': 'meet-machine'
     };
 
     // --- TRANSLATIONS (EN & AR) ---
@@ -1338,7 +1342,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'p34-title', 'p35-title', 'p36-title', 'p37-title', 'p66-title', 'p67-title',
             'p68-title', 'p69-title', 'p70-title', 'p71-title', 'p72-title', 'p80-title',
             'p82-title', 'p85-title', 'p86-title', 'p87-title', 'p88-title', 'p89-title',
-            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title', 'p114-title'
+            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title', 'p114-title', 'p115-title', 'p116-title'
         ]),
         ui: new Set([
             'p47-title', 'p50-title', 'p73-title', 'p74-title', 'p75-title', 'p76-title',
@@ -1657,10 +1661,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>`;
             }
 
-            const loadingAttr = index < 16 ? 'eager' : 'lazy';
-            const priorityAttr = index < 8 ? ' fetchpriority="high"' : '';
+            const loadingAttr = index < 12 ? 'eager' : 'lazy';
             portfolioItem.innerHTML = `
-                <img src="${item.image}" alt="${title}" loading="${loadingAttr}"${priorityAttr} decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/400x250/111113/DAA520?text=Image+Not+Found';">
+                <img src="${item.image}" alt="${title}" loading="${loadingAttr}" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/400x250/111113/DAA520?text=Image+Not+Found';">
                 <div class="portfolio-overlay">
                     ${linksHtml}
                 </div>`;
@@ -1761,6 +1764,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
         });
+
+        const navPortfolioCountEl = getElem('#nav-portfolio-count');
+        if (navPortfolioCountEl) {
+            navPortfolioCountEl.textContent = portfolioData.length;
+        }
+
+        const navCertsCountEl = getElem('#nav-certs-count');
+        if (navCertsCountEl && typeof certifications !== 'undefined') {
+            navCertsCountEl.textContent = certifications.length;
+        }
 
         const typingSource = translations[lang]['typing-words'];
         state.typing.words = Array.isArray(typingSource) ? typingSource : String(typingSource).split(',');
@@ -2204,4 +2217,5 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     initialize();
+    if (document.readyState === 'complete') { ensureServices3D(); } else { window.addEventListener('load', ensureServices3D, { once: true }); }
 });

@@ -748,20 +748,20 @@ export function createServices3DHero(containerEl) {
         // Central Full-Stack Sculpture motion
         const coreRise = THREE.MathUtils.lerp(-1.55, coreBaseY, easedIntro);
         coreGroup.position.y = coreRise + Math.sin(totalTime * 1.15) * 0.1;
-        coreGroup.rotation.y = totalTime * 0.28 + pointerX * 0.34 + (1 - easedIntro) * 1.05;
+        coreGroup.rotation.y = totalTime * 0.55 + pointerX * 0.34 + (1 - easedIntro) * 1.05;
         coreGroup.rotation.x = pointerY * 0.12;
 
-        orbitRingA.rotation.z = totalTime * 0.62;
-        orbitRingB.rotation.z = -totalTime * 0.46;
-        orbitRingC.rotation.x = 0.55 + totalTime * 0.38;
-        apiGroup.rotation.y = -totalTime * 0.55;
+        orbitRingA.rotation.z = totalTime * 1.15;
+        orbitRingB.rotation.z = -totalTime * 0.90;
+        orbitRingC.rotation.x = 0.55 + totalTime * 0.72;
+        apiGroup.rotation.y = -totalTime * 0.95;
 
         // Flowing golden data packets along 3D spline routes
         for (let c = 0; c < dataStreamCurves.length; c++) {
             const curve = dataStreamCurves[c];
             for (let k = 0; k < 3; k++) {
                 const idx = c * 3 + k;
-                const u = (totalTime * 0.28 + k * 0.333 + c * 0.19) % 1;
+                const u = (totalTime * 0.45 + k * 0.333 + c * 0.19) % 1;
                 curve.getPointAt(u, _pt);
                 _dummy.position.copy(_pt);
                 _dummy.scale.setScalar((0.75 + Math.sin(u * Math.PI) * 0.55) * easedIntro);
@@ -788,7 +788,7 @@ export function createServices3DHero(containerEl) {
                 : THREE.MathUtils.clamp((entranceElapsed - p.delay) / 0.85, 0, 1);
             const easedP = 1 - Math.pow(1 - localT, 3);
 
-            const floatY = Math.sin(totalTime * 1.3 + p.phase) * 0.14;
+            const floatY = Math.sin(totalTime * 1.9 + p.phase) * 0.22;
             const depthShift = (1 - easedP) * -2.4;
             const px = (p.resolvedX ?? p.baseX) + pointerX * (0.3 + (i % 3) * 0.12);
             const py = p.baseY + floatY - (1 - easedP) * 0.75 - pointerY * 0.2;
@@ -803,8 +803,8 @@ export function createServices3DHero(containerEl) {
         // Instanced golden particles
         for (let i = 0; i < particleCount; i++) {
             const d = particleData[i];
-            const yOff = Math.sin(totalTime * d.speed + d.phase) * 0.32;
-            const xOff = Math.cos(totalTime * d.speed * 0.7 + d.phase) * 0.22;
+            const yOff = Math.sin(totalTime * d.speed + d.phase) * 0.55;
+            const xOff = Math.cos(totalTime * d.speed * 0.7 + d.phase) * 0.42;
             _dummy.position.set(d.px + xOff, d.py + yOff, d.pz);
             _dummy.rotation.set(totalTime * d.speed * 0.7, totalTime * d.speed * 0.9, 0);
             _dummy.scale.setScalar(d.sc * easedIntro);
@@ -879,10 +879,6 @@ export function createServices3DHero(containerEl) {
     function triggerEntrance() {
         if (isDisposed) return;
         syncRtlLayout();
-        if (!prefersReducedMotion) {
-            entranceElapsed = 0;
-            camera.position.set(0, 3.4, 14.4);
-        }
         start();
     }
 
@@ -925,6 +921,9 @@ export function createServices3DHero(containerEl) {
             renderer.domElement.parentNode.removeChild(renderer.domElement);
         }
     }
+
+    updateScene(0, 5.0);
+    renderer.render(scene, camera);
 
     return {
         start,
