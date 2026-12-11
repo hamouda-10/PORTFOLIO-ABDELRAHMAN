@@ -2217,4 +2217,5 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     initialize();
+    if (document.readyState === 'complete') { ensureServices3D(); } else { window.addEventListener('load', ensureServices3D, { once: true }); }
 });
