@@ -3090,3 +3090,5 @@ html[dir="rtl"] .services-hero-eyebrow {
 
 .skills-grid > .skill-card{box-shadow:0 0 22px rgba(218,165,32,.42),0 0 3px rgba(218,165,32,.55)}
 .skills-grid > .skill-card:hover{box-shadow:0 0 34px rgba(218,165,32,.65),0 10px 24px rgba(0,0,0,.45)}
+
+.about-details-item{border:2px solid var(--gold-border);border-radius:12px;padding:1.35rem 0.95rem}
