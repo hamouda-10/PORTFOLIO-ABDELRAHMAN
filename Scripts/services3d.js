@@ -650,6 +650,116 @@ export function createServices3DHero(containerEl) {
     if (particleMesh.instanceColor) particleMesh.instanceColor.needsUpdate = true;
     worldGroup.add(particleMesh);
 
+    // --- 7. GOLDEN STAR FIELD (THREE.Points, 220 points behind sculpture) ---
+    const starCount = 220;
+    const starPositions = new Float32Array(starCount * 3);
+    const starSpeeds = new Float32Array(starCount);
+    for (let i = 0; i < starCount; i++) {
+        starPositions[i * 3] = (Math.random() - 0.5) * 16.0;       // x: -8 .. 8
+        starPositions[i * 3 + 1] = -3.0 + Math.random() * 7.0;     // y: -3 .. 4
+        starPositions[i * 3 + 2] = -6.0 - Math.random() * 8.0;     // z: -6 .. -14
+        starSpeeds[i] = 0.75 + Math.random() * 0.55;
+    }
+    const starGeo = trackGeo(new THREE.BufferGeometry());
+    const starPosAttr = new THREE.BufferAttribute(starPositions, 3);
+    starGeo.setAttribute('position', starPosAttr);
+    const starMat = trackMat(new THREE.PointsMaterial({
+        color: 0xDAA520,
+        size: 0.085,
+        sizeAttenuation: true,
+        transparent: true,
+        opacity: 0.55,
+        depthWrite: false,
+    }));
+    const starField = new THREE.Points(starGeo, starMat);
+    starField.frustumCulled = false;
+    scene.add(starField);
+
+    // --- 8. SWEEPING GOLDEN LASER BEAMS (3 thin planes via InstancedMesh) ---
+    const laserCount = 3;
+    const laserGeo = trackGeo(new THREE.PlaneGeometry(0.036, 6.4));
+    const laserMat = trackMat(new THREE.MeshBasicMaterial({
+        color: 0xF7D060,
+        transparent: true,
+        opacity: 0.24,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        side: THREE.DoubleSide,
+    }));
+    const laserMesh = new THREE.InstancedMesh(laserGeo, laserMat, laserCount);
+    laserMesh.frustumCulled = false;
+    const laserBeams = [
+        { x: -7.5, y: 0.25, z: -2.9, speed: 2.35, rotZ: 0.08, scaleY: 1.0 },
+        { x: 2.5, y: 0.1, z: -4.4, speed: -1.75, rotZ: -0.06, scaleY: 1.15 },
+        { x: -1.5, y: 0.4, z: -5.6, speed: 3.1, rotZ: 0.04, scaleY: 1.25 },
+    ];
+    scene.add(laserMesh);
+
+    // --- 9. RISING GOLDEN SPARKS (THREE.Points, 120 points) & 3 DIAGONAL LIGHT STREAKS ---
+    const sparkCount = 120;
+    const sparkPositions = new Float32Array(sparkCount * 3);
+    const sparkColors = new Float32Array(sparkCount * 3);
+    const sparkSpeeds = new Float32Array(sparkCount);
+    const sparkPhases = new Float32Array(sparkCount);
+    _color.setHex(0xF7D060);
+    const sparkBaseR = _color.r;
+    const sparkBaseG = _color.g;
+    const sparkBaseB = _color.b;
+    const sparkMinY = -2.5;
+    const sparkMaxY = 3.5;
+    const sparkSpanY = sparkMaxY - sparkMinY;
+
+    for (let i = 0; i < sparkCount; i++) {
+        const sy = sparkMinY + Math.random() * sparkSpanY;
+        sparkPositions[i * 3] = (Math.random() - 0.5) * 14.4;
+        sparkPositions[i * 3 + 1] = sy;
+        sparkPositions[i * 3 + 2] = -4.8 + Math.random() * 5.6;
+        sparkSpeeds[i] = 0.55 + Math.random() * 1.15;
+        sparkPhases[i] = Math.random() * Math.PI * 2;
+        const life = (sy - sparkMinY) / sparkSpanY;
+        const fade = Math.min(life * 5.0, 1.0) * Math.max(0.0, 1.0 - life * life);
+        sparkColors[i * 3] = sparkBaseR * fade;
+        sparkColors[i * 3 + 1] = sparkBaseG * fade;
+        sparkColors[i * 3 + 2] = sparkBaseB * fade;
+    }
+    const sparkGeo = trackGeo(new THREE.BufferGeometry());
+    const sparkPosAttr = new THREE.BufferAttribute(sparkPositions, 3);
+    const sparkColAttr = new THREE.BufferAttribute(sparkColors, 3);
+    sparkGeo.setAttribute('position', sparkPosAttr);
+    sparkGeo.setAttribute('color', sparkColAttr);
+    const sparkMat = trackMat(new THREE.PointsMaterial({
+        color: 0xFFFFFF,
+        vertexColors: true,
+        size: 0.068,
+        sizeAttenuation: true,
+        transparent: true,
+        opacity: 0.85,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+    }));
+    const sparkPoints = new THREE.Points(sparkGeo, sparkMat);
+    sparkPoints.frustumCulled = false;
+    scene.add(sparkPoints);
+
+    const streakCount = 3;
+    const streakGeo = trackGeo(new THREE.PlaneGeometry(3.4, 0.026));
+    const streakMat = trackMat(new THREE.MeshBasicMaterial({
+        color: 0xF7D060,
+        transparent: true,
+        opacity: 0.22,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        side: THREE.DoubleSide,
+    }));
+    const streakMesh = new THREE.InstancedMesh(streakGeo, streakMat, streakCount);
+    streakMesh.frustumCulled = false;
+    const lightStreaks = [
+        { progress: 0.1, speed: 0.065, startX: -9.5, startY: -2.4, dx: 19.0, dy: 6.2, z: -3.5, rotZ: Math.atan2(6.2, 19.0), scaleX: 1.0 },
+        { progress: 0.48, speed: 0.082, startX: -9.5, startY: -1.2, dx: 19.0, dy: 5.4, z: -5.1, rotZ: Math.atan2(5.4, 19.0), scaleX: 1.2 },
+        { progress: 0.82, speed: 0.052, startX: -9.5, startY: -3.0, dx: 19.0, dy: 7.0, z: -6.4, rotZ: Math.atan2(7.0, 19.0), scaleX: 0.9 },
+    ];
+    scene.add(streakMesh);
+
     if (!isSoftwareGl) {
         renderer.compile(scene, camera);
     }
@@ -812,6 +922,64 @@ export function createServices3DHero(containerEl) {
             particleMesh.setMatrixAt(i, _dummy.matrix);
         }
         particleMesh.instanceMatrix.needsUpdate = true;
+
+        // 1) Golden star field slow downward drift with wrap-around
+        for (let i = 0; i < starCount; i++) {
+            const yi = i * 3 + 1;
+            let sy = starPositions[yi] - dt * 0.35 * starSpeeds[i];
+            if (sy < -3.0) sy += 7.0;
+            starPositions[yi] = sy;
+        }
+        starPosAttr.needsUpdate = true;
+
+        // 2) Sweeping golden laser beams across horizontal bounds
+        for (let i = 0; i < laserCount; i++) {
+            const b = laserBeams[i];
+            b.x += dt * b.speed;
+            if (b.x > 8.5) b.x = -8.5;
+            else if (b.x < -8.5) b.x = 8.5;
+            _dummy.position.set(b.x, b.y, b.z);
+            _dummy.rotation.set(0, 0, b.rotZ);
+            _dummy.scale.set(1, b.scaleY, 1);
+            _dummy.updateMatrix();
+            laserMesh.setMatrixAt(i, _dummy.matrix);
+        }
+        laserMesh.instanceMatrix.needsUpdate = true;
+
+        // 3) Rising golden sparks that fade near the top and cycle
+        for (let i = 0; i < sparkCount; i++) {
+            const xi = i * 3;
+            const yi = xi + 1;
+            let sy = sparkPositions[yi] + dt * sparkSpeeds[i];
+            let sx = sparkPositions[xi] + Math.sin(totalTime * 1.3 + sparkPhases[i]) * 0.08 * dt;
+            if (sy > sparkMaxY) {
+                sy = sparkMinY;
+                sx = (Math.random() - 0.5) * 14.4;
+            }
+            sparkPositions[xi] = sx;
+            sparkPositions[yi] = sy;
+            const life = (sy - sparkMinY) / sparkSpanY;
+            const fade = Math.min(life * 5.0, 1.0) * Math.max(0.0, 1.0 - life * life);
+            sparkColors[xi] = sparkBaseR * fade;
+            sparkColors[yi] = sparkBaseG * fade;
+            sparkColors[xi + 2] = sparkBaseB * fade;
+        }
+        sparkPosAttr.needsUpdate = true;
+        sparkColAttr.needsUpdate = true;
+
+        // 4) Diagonal golden light streaks sliding across the scene
+        for (let i = 0; i < streakCount; i++) {
+            const s = lightStreaks[i];
+            s.progress = (s.progress + dt * s.speed) % 1.0;
+            const px = s.startX + s.dx * s.progress;
+            const py = s.startY + s.dy * s.progress;
+            _dummy.position.set(px, py, s.z);
+            _dummy.rotation.set(0, 0, s.rotZ);
+            _dummy.scale.set(s.scaleX, 1, 1);
+            _dummy.updateMatrix();
+            streakMesh.setMatrixAt(i, _dummy.matrix);
+        }
+        streakMesh.instanceMatrix.needsUpdate = true;
     }
 
     function afterDraw(cb) {
