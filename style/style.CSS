@@ -3081,3 +3081,9 @@ html[dir="rtl"] .services-hero-eyebrow {
         font-size: 1.05rem;
     }
 }
+
+/* كل كروت المهارات لها نفس الحد المرئي */
+.skills-grid > .skill-card {
+    border: 2px solid var(--gold-border);
+    border-radius: 12px;
+}
