@@ -455,6 +455,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p86-title', image: 'images/Websites/fable-five.jpg', liveUrl: 'https://fable-five.ai.studio', repoUrl: 'https://github.com/hamouda-10/fable-five' },
         { category: 'websites', titleKey: 'p90-title', image: '/assets/aistudio/image_38d17970.png', liveUrl: 'https://glassess.ai.studio', repoUrl: 'https://github.com/hamouda-10/glassess' },
         { category: 'websites', titleKey: 'p91-title', image: '/assets/aistudio/image_8def3df0.png', liveUrl: 'https://bun-cake.ai.studio', repoUrl: 'https://github.com/hamouda-10/bun-cake' },
+        { category: 'websites', titleKey: 'p117-title', image: '/assets/aistudio/image_a690decc.png', liveUrl: 'https://cherry-float.ai.studio', repoUrl: 'https://github.com/hamouda-10/-cherry-float' },
         { category: 'websites', titleKey: 'p110-title', image: '/assets/aistudio/image_66e047e9.png', liveUrl: 'https://berry-bell.ai.studio', repoUrl: 'https://github.com/hamouda-10/berry-bell' },
         { category: 'websites', titleKey: 'p89-title', image: '/assets/aistudio/image_fc6678df.png', liveUrl: 'https://library-cd.ai.studio', repoUrl: 'https://github.com/hamouda-10/library-cd' },
         { category: 'websites', titleKey: 'p87-title', image: '/assets/aistudio/image_6beacf90.png', liveUrl: 'https://hot-solar.ai.studio', repoUrl: 'https://github.com/hamouda-10/hot-solar' },
@@ -517,6 +518,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p38-title', image: 'images/Websites/CAMERA.jpg', liveUrl: 'https://hamouda-10.github.io/camera/', repoUrl: 'https://github.com/hamouda-10/camera' },
         { category: 'websites', titleKey: 'p39-title', image: 'images/Websites/PEXELZO.jpg', liveUrl: 'https://pixelzo.ai.studio/', repoUrl: 'https://github.com/hamouda-10/PEXELZO' },
         { category: 'websites', titleKey: 'p40-title', image: 'https://cv-analyzer-aag.pages.dev/card.png', liveUrl: 'https://cv-analyzer-aag.pages.dev/', repoUrl: 'https://github.com/hamouda-10/CV-CHECKER' },
+        { category: 'websites', titleKey: 'p118-title', image: 'https://hamouda-10.github.io/PORTFOLIO-ABDELRAHMAN/images/Websites/exam-focus-burst.jpg', liveUrl: 'https://hamouda-10.github.io/exam-focus-guard/', repoUrl: 'https://github.com/hamouda-10/exam-focus-guard' },
         { category: 'websites', titleKey: 'p41-title', image: 'images/Websites/GYMFLOW.jpg', liveUrl: 'https://pulse-gym.pages.dev', repoUrl: 'https://github.com/hamouda-10/GymFlow-Pro' },
         { category: 'websites', titleKey: 'p42-title', image: 'images/Websites/VIRAL CONTENT.jpg', liveUrl: 'https://hamouda-10.github.io/Estate-Lens/', repoUrl: 'https://github.com/hamouda-10/Estate-Lens' },
         { category: 'websites', titleKey: 'p43-title', image: 'images/Websites/Fruit.jpg', liveUrl: 'https://hamouda-10.github.io/TRANING-PROJECT/', repoUrl: 'https://github.com/hamouda-10/TRANING-PROJECT' },
@@ -685,13 +687,15 @@ document.addEventListener('DOMContentLoaded', () => {
         'p113-title': 'REDLINE WORKS',
         'p114-title': 'FIGGO',
         'p115-title': 'dar-dromella',
-        'p116-title': 'meet-machine'
+        'p116-title': 'meet-machine',
+        'p117-title': 'cherry-float'
     };
 
     // --- TRANSLATIONS (EN & AR) ---
     const translations = {
         en: {
             ...projectTitles,
+            'p118-title': 'Exam Focus Guard',
             pageTitle: 'ABDELRAHMAN HAMOUDA',
             myName: 'ABDELRAHMAN HAMOUDA',
             'nav-home': 'Home',
@@ -1010,6 +1014,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         ar: {
             ...projectTitles,
+            'p118-title': 'كاشف التركيز في الامتحان',
             pageTitle: 'عبدالرحمن حمودة - مطور Full-Stack ومصمم UI/UX',
             myName: 'عبدالرحمن حمودة',
             'nav-home': 'الرئيسية',
@@ -1335,14 +1340,14 @@ document.addEventListener('DOMContentLoaded', () => {
             'p27-title', 'p38-title', 'p39-title', 'p40-title', 'p41-title', 'p42-title',
             'p51-title', 'p52-title', 'p53-title', 'p54-title', 'p55-title', 'p56-title',
             'p57-title', 'p58-title', 'p59-title', 'p60-title', 'p61-title', 'p62-title',
-            'p63-title', 'p64-title', 'p65-title'
+            'p63-title', 'p64-title', 'p65-title', 'p118-title'
         ]),
         creative: new Set([
             'p9-title', 'p29-title', 'p30-title', 'p31-title', 'p32-title', 'p33-title',
             'p34-title', 'p35-title', 'p36-title', 'p37-title', 'p66-title', 'p67-title',
             'p68-title', 'p69-title', 'p70-title', 'p71-title', 'p72-title', 'p80-title',
             'p82-title', 'p85-title', 'p86-title', 'p87-title', 'p88-title', 'p89-title',
-            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title', 'p114-title', 'p115-title', 'p116-title'
+            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title', 'p114-title', 'p115-title', 'p116-title', 'p117-title'
         ]),
         ui: new Set([
             'p47-title', 'p50-title', 'p73-title', 'p74-title', 'p75-title', 'p76-title',
