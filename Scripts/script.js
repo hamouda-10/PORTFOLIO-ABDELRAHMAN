@@ -460,6 +460,8 @@ document.addEventListener('DOMContentLoaded', () => {
         { category: 'websites', titleKey: 'p89-title', image: '/assets/aistudio/image_fc6678df.png', liveUrl: 'https://library-cd.ai.studio', repoUrl: 'https://github.com/hamouda-10/library-cd' },
         { category: 'websites', titleKey: 'p87-title', image: '/assets/aistudio/image_6beacf90.png', liveUrl: 'https://hot-solar.ai.studio', repoUrl: 'https://github.com/hamouda-10/hot-solar' },
         { category: 'websites', titleKey: 'p108-title', image: '/assets/aistudio/image_aab81e71.png', liveUrl: 'https://cave-ostara.ai.studio', repoUrl: 'https://github.com/hamouda-10/cave-ostara' },
+        { category: 'websites', titleKey: 'p121-title', image: '/assets/aistudio/image_3b6d5c1c.png', liveUrl: 'https://pizza-mania.ai.studio', repoUrl: 'https://github.com/hamouda-10/pizza-mania' },
+        { category: 'websites', titleKey: 'p120-title', image: 'images/Websites/taboona-pizza.jpg', liveUrl: 'https://taboona.ai.studio', repoUrl: 'https://github.com/hamouda-10/taboona' },
         { category: 'websites', titleKey: 'p95-title', image: '/assets/aistudio/image_76f814a0.png', liveUrl: 'https://sapheira.ai.studio', repoUrl: 'https://github.com/hamouda-10/sapheira' },
         { category: 'websites', titleKey: 'p106-title', image: '/assets/aistudio/image_e60a7564.png', liveUrl: 'https://golden-shose.ai.studio', repoUrl: 'https://github.com/hamouda-10/golden-shose' },
         { category: 'websites', titleKey: 'p88-title', image: '/assets/aistudio/image_c3793432.png', liveUrl: 'https://pearl-teaa.ai.studio', repoUrl: 'https://github.com/hamouda-10/pearl-teaa' },
@@ -689,7 +691,9 @@ document.addEventListener('DOMContentLoaded', () => {
         'p114-title': 'FIGGO',
         'p115-title': 'dar-dromella',
         'p116-title': 'meet-machine',
-        'p117-title': 'cherry-float'
+        'p117-title': 'cherry-float',
+        'p120-title': 'taboona',
+        'p121-title': 'pizza-mania'
     };
 
     // --- TRANSLATIONS (EN & AR) ---
@@ -698,6 +702,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ...projectTitles,
             'p118-title': 'Exam Focus Guard',
             'p119-title': 'Stadium Ticketing',
+            'p120-title': 'Taboona',
             pageTitle: 'ABDELRAHMAN HAMOUDA',
             myName: 'ABDELRAHMAN HAMOUDA',
             'nav-home': 'Home',
@@ -1018,6 +1023,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ...projectTitles,
             'p118-title': 'كاشف التركيز في الامتحان',
             'p119-title': 'حجز تذاكر الاستاد',
+            'p120-title': 'طابونة',
             pageTitle: 'عبدالرحمن حمودة - مطور Full-Stack ومصمم UI/UX',
             myName: 'عبدالرحمن حمودة',
             'nav-home': 'الرئيسية',
@@ -1350,7 +1356,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'p34-title', 'p35-title', 'p36-title', 'p37-title', 'p66-title', 'p67-title',
             'p68-title', 'p69-title', 'p70-title', 'p71-title', 'p72-title', 'p80-title',
             'p82-title', 'p85-title', 'p86-title', 'p87-title', 'p88-title', 'p89-title',
-            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title', 'p114-title', 'p115-title', 'p116-title', 'p117-title'
+            'p90-title', 'p91-title', 'p95-title', 'p98-title', 'p101-title', 'p102-title', 'p103-title', 'p104-title', 'p105-title', 'p106-title', 'p107-title', 'p108-title', 'p109-title', 'p110-title', 'p111-title', 'p112-title', 'p113-title', 'p114-title', 'p115-title', 'p116-title', 'p117-title', 'p121-title'
         ]),
         ui: new Set([
             'p47-title', 'p50-title', 'p73-title', 'p74-title', 'p75-title', 'p76-title',

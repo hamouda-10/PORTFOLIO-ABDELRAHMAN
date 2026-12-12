@@ -123,6 +123,42 @@
 
         <aside id="sidebar">
             <div class="profile-container">
+            <!-- Atom orbits: the profile photo is the nucleus, small particles drift along the orbits -->
+            <svg class="atom-orbits" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                <g transform="rotate(-36 100 100)">
+                    <path id="atom-orbit-1" class="atom-orbit" d="M16 100a84 24 0 1 0 168 0a84 24 0 1 0 -168 0" />
+                    <g class="atom-electron">
+                        <circle class="atom-particle-core" r="2.6" />
+                        <animateMotion dur="16.0s" begin="0s" repeatCount="indefinite"><mpath href="#atom-orbit-1" /></animateMotion>
+                    </g>
+                    <g class="atom-electron">
+                        <circle class="atom-particle-core" r="2.6" />
+                        <animateMotion dur="16.0s" begin="-8.0s" repeatCount="indefinite"><mpath href="#atom-orbit-1" /></animateMotion>
+                    </g>
+                </g>
+                <g transform="rotate(36 100 100)">
+                    <path id="atom-orbit-2" class="atom-orbit" d="M16 100a84 24 0 1 0 168 0a84 24 0 1 0 -168 0" />
+                    <g class="atom-electron">
+                        <circle class="atom-particle-core" r="2.6" />
+                        <animateMotion dur="20.0s" begin="0s" repeatCount="indefinite"><mpath href="#atom-orbit-2" /></animateMotion>
+                    </g>
+                    <g class="atom-electron">
+                        <circle class="atom-particle-core" r="2.6" />
+                        <animateMotion dur="20.0s" begin="-10.0s" repeatCount="indefinite"><mpath href="#atom-orbit-2" /></animateMotion>
+                    </g>
+                </g>
+                <g transform="rotate(90 100 100)">
+                    <path id="atom-orbit-3" class="atom-orbit" d="M38 100a62 18 0 1 0 124 0a62 18 0 1 0 -124 0" />
+                    <g class="atom-electron">
+                        <circle class="atom-particle-core" r="2.6" />
+                        <animateMotion dur="24.0s" begin="0s" repeatCount="indefinite"><mpath href="#atom-orbit-3" /></animateMotion>
+                    </g>
+                    <g class="atom-electron">
+                        <circle class="atom-particle-core" r="2.6" />
+                        <animateMotion dur="24.0s" begin="-12.0s" repeatCount="indefinite"><mpath href="#atom-orbit-3" /></animateMotion>
+                    </g>
+                </g>
+            </svg>
                 <div class="profile-image-wrapper">
                     <img src="images/60.png" alt="Profile Picture" decoding="async" fetchpriority="high"
                         onerror="this.onerror=null;this.src='https://i.ibb.co/6rHM8V8/profile-pic-sidebar.png';">

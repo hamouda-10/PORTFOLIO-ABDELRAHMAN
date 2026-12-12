@@ -380,6 +380,18 @@ html[dir="rtl"] .nav-btn i {
     color: #101013;
 }
 
+.nav-btn.active[data-section="certifications"] > span:last-child,
+.nav-btn.active[data-section="portfolio"] > span:last-child {
+    color: #101013 !important;
+    background: rgba(16, 16, 19, 0.14) !important;
+    border-color: rgba(16, 16, 19, 0.35) !important;
+}
+
+.nav-btn.active[data-section="certifications"] > span:last-child i,
+.nav-btn.active[data-section="portfolio"] > span:last-child i {
+    color: #101013 !important;
+}
+
 .sidebar-footer {
     display: flex;
     flex-direction: column;
@@ -3092,3 +3104,43 @@ html[dir="rtl"] .services-hero-eyebrow {
 .skills-grid > .skill-card:hover{box-shadow:0 0 34px rgba(218,165,32,.65),0 10px 24px rgba(0,0,0,.45)}
 
 .about-details-item{border:2px solid var(--gold-border);border-radius:12px;padding:1.35rem 0.95rem}
+
+/* ===== Atom orbits around the sidebar profile photo (photo = nucleus) ===== */
+.profile-container {
+    position: relative;
+}
+
+.profile-image-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.atom-orbits {
+    position: absolute;
+    top: 55px;
+    left: 50%;
+    width: 200px;
+    height: 200px;
+    margin-left: -100px;
+    transform: translateY(-50%);
+    overflow: visible;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.atom-orbit {
+    fill: none;
+    stroke: rgba(200, 145, 15, 0.72);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+}
+
+.atom-particle-core {
+    fill: rgba(247, 208, 96, 0.85);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .atom-orbits .atom-electron {
+        display: none;
+    }
+}
